@@ -1,0 +1,1085 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="دليل شامل للحياة الصحية للطلاب - وجبات صحية، تمارين، نصائح">
+    <title>دليل الحياة الصحية للطلاب - الرئيسية</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800;900&display=swap" rel="stylesheet">
+    
+    <!-- Google fonts offline -->
+    <link href="Fonts/Myfont.ttf" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <!-- File Offline -->
+    <link rel="stylesheet" href="CSS/Abdo.css">
+
+    <!-- Tailwind Config -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'cairo': ['Cairo', 'sans-serif'],
+                    },
+                    colors: {
+                        primary: {
+                            50: '#e8f5e9',
+                            100: '#c8e6c9',
+                            200: '#a5d6a7',
+                            300: '#81c784',
+                            400: '#66bb6a',
+                            500: '#4caf50',
+                            600: '#43a047',
+                            700: '#388e3c',
+                            800: '#2e7d32',
+                            900: '#1b5e20',
+                        },
+                        secondary: {
+                            50: '#fff3e0',
+                            100: '#ffe0b2',
+                            200: '#ffcc80',
+                            300: '#ffb74d',
+                            400: '#ffa726',
+                            500: '#ff9800',
+                            600: '#fb8c00',
+                            700: '#f57c00',
+                            800: '#ef6c00',
+                            900: '#e65100',
+                        },
+                    },
+                    animation: {
+                        'gradient': 'gradient 8s linear infinite',
+                        'float': 'float 6s ease-in-out infinite',
+                        'pulse-slow': 'pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+                        'bounce-slow': 'bounce 2s infinite',
+                        'slide-up': 'slideUp 0.5s ease-out',
+                        'slide-down': 'slideDown 0.5s ease-out',
+                        'scale-in': 'scaleIn 0.5s ease-out',
+                    },
+                    keyframes: {
+                        gradient: {
+                            '0%, 100%': { backgroundPosition: '0% 50%' },
+                            '50%': { backgroundPosition: '100% 50%' },
+                        },
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0px)' },
+                            '50%': { transform: 'translateY(-20px)' },
+                        },
+                        slideUp: {
+                            '0%': { transform: 'translateY(100px)', opacity: '0' },
+                            '100%': { transform: 'translateY(0)', opacity: '1' },
+                        },
+                        slideDown: {
+                            '0%': { transform: 'translateY(-100px)', opacity: '0' },
+                            '100%': { transform: 'translateY(0)', opacity: '1' },
+                        },
+                        scaleIn: {
+                            '0%': { transform: 'scale(0.9)', opacity: '0' },
+                            '100%': { transform: 'scale(1)', opacity: '1' },
+                        },
+                    },
+                }
+            }
+        }
+    </script>
+    
+    <style>
+        body {
+            font-family: 'Cairo', sans-serif;
+        }
+        
+        .gradient-text {
+            background: linear-gradient(135deg, #4caf50, #2196f3);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .card-hover {
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        
+        .card-hover:hover {
+            transform: translateY(-10px) scale(1.02);
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.15);
+        }
+        
+        @keyframes gradient {
+            0%, 100% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+        }
+        
+        .animate-gradient {
+            background-size: 200% 200%;
+            animation: gradient 8s ease infinite;
+        }
+    </style>
+</head>
+<body class="bg-gradient-to-br from-gray-50 via-white to-gray-100 min-h-screen">
+
+    <!-- Header -->
+    <header class="sticky top-0 z-50 bg-white/80 backdrop-blur-xl shadow-lg border-b border-gray-100 animate-slide-down">
+        <nav class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <!-- Logo -->
+                <div class="flex items-center gap-3 group">
+                    <div class="relative">
+                        <img src="images/logo.webp" alt="شعار الموقع" class="relative w-16 h-16 rounded-2xl shadow-lg transform group-hover:scale-110 transition-transform duration-300">
+                    </div>
+                    <div>
+                        <h1 class="text-2xl font-black gradient-text">دليل الحياة الصحية</h1>
+                        <p class="text-xs text-gray-500 font-semibold">للطلاب الأصحاء المتفوقين</p>
+                    </div>
+                </div>
+
+                <!-- Desktop Navigation -->
+                <div class="hidden lg:flex items-center gap-2">
+                    <a href="index.html" class="relative px-6 py-3 text-white bg-gradient-to-r from-primary-600 to-primary-500 rounded-xl font-bold shadow-lg hover:shadow-xl transform hover:-translate-y-0.5 transition-all duration-300">
+                        <i class="fas fa-home ml-2"></i>
+                        الرئيسية
+                    </a>
+                    <a href="meals.html" class="px-6 py-3 text-gray-700 hover:text-primary-600 rounded-xl font-bold hover:bg-primary-50 transition-all duration-300">
+                        <i class="fas fa-utensils ml-2"></i>
+                        وجبات صحية
+                    </a>
+                    <a href="exercises.html" class="px-6 py-3 text-gray-700 hover:text-primary-600 rounded-xl font-bold hover:bg-primary-50 transition-all duration-300">
+                        <i class="fas fa-dumbbell ml-2"></i>
+                        التمارين
+                    </a>
+                    <a href="tips.html" class="px-6 py-3 text-gray-700 hover:text-primary-600 rounded-xl font-bold hover:bg-primary-50 transition-all duration-300">
+                        <i class="fas fa-lightbulb ml-2"></i>
+                        النصائح
+                    </a>
+                    <a href="contact.html" class="px-6 py-3 text-white bg-gradient-to-r from-secondary-600 to-secondary-500 rounded-xl font-bold shadow-lg hover:shadow-xl transform hover:-translate-y-0.5 transition-all duration-300">
+                        <i class="fas fa-envelope ml-2"></i>
+                        تواصل معنا
+                    </a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-btn" class="lg:hidden p-3 rounded-xl bg-primary-100 text-primary-700 hover:bg-primary-200 transition-colors">
+                    <i class="fas fa-bars text-xl"></i>
+                </button>
+            </div>
+
+            <!-- Mobile Navigation -->
+            <div id="mobile-menu" class="hidden lg:hidden pb-4 animate-slide-down">
+                <div class="flex flex-col gap-2">
+                    <a href="index.html" class="px-6 py-3 text-white bg-gradient-to-r from-primary-600 to-primary-500 rounded-xl font-bold">
+                        <i class="fas fa-home ml-2"></i>
+                        الرئيسية
+                    </a>
+                    <a href="meals.html" class="px-6 py-3 text-gray-700 hover:bg-primary-50 rounded-xl font-bold">
+                        <i class="fas fa-utensils ml-2"></i>
+                        وجبات صحية
+                    </a>
+                    <a href="exercises.html" class="px-6 py-3 text-gray-700 hover:bg-primary-50 rounded-xl font-bold">
+                        <i class="fas fa-dumbbell ml-2"></i>
+                        التمارين
+                    </a>
+                    <a href="tips.html" class="px-6 py-3 text-gray-700 hover:bg-primary-50 rounded-xl font-bold">
+                        <i class="fas fa-lightbulb ml-2"></i>
+                        النصائح
+                    </a>
+                    <a href="contact.html" class="px-6 py-3 text-white bg-gradient-to-r from-secondary-600 to-secondary-500 rounded-xl font-bold">
+                        <i class="fas fa-envelope ml-2"></i>
+                        تواصل معنا
+                    </a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative overflow-hidden py-20 lg:py-32">
+        <!-- Animated Background -->
+        <div class="absolute inset-0 bg-gradient-to-br from-primary-600 via-primary-500 to-secondary-500 animate-gradient"></div>
+        <div class="absolute inset-0 opacity-10">
+            <div class="absolute top-10 right-10 w-72 h-72 bg-white rounded-full blur-3xl animate-float"></div>
+            <div class="absolute bottom-10 left-10 w-96 h-96 bg-white rounded-full blur-3xl animate-float" style="animation-delay: 2s;"></div>
+        </div>
+
+        <div class="relative container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <!-- Text Content -->
+                <div class="text-white space-y-8 animate-slide-up">
+                    <div class="inline-flex items-center gap-2 px-4 py-2 bg-white/20 backdrop-blur-sm rounded-full border border-white/30">
+                        <span class="relative flex h-3 w-3">
+                            <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-white opacity-75"></span>
+                            <span class="relative inline-flex rounded-full h-3 w-3 bg-white"></span>
+                        </span>
+                        <span class="text-sm font-bold">مشروع مسابقة مواقع الويب 2026</span>
+                    </div>
+
+                    <h2 class="text-4xl lg:text-6xl font-black leading-tight">
+                        ذاكر صح... عشان تنجح 
+                        <span class="block mt-2">بصحة! 🎓💚</span>
+                    </h2>
+
+                    <p class="text-xl lg:text-2xl text-white/90 leading-relaxed font-medium">
+                        مرحباً بك في دليلك الشخصي للحياة الصحية أثناء المذاكرة! 
+                        هنا ستجد كل ما تحتاجه لتحقيق التوازن بين النجاح الدراسي والصحة الجيدة.
+                        <span class="block mt-3 text-yellow-300 font-bold">نحن نؤمن أن الطالب الصحي هو طالب متفوق!</span>
+                    </p>
+
+                    <div class="flex flex-wrap gap-4">
+                        <a href="meals.html" class="group relative inline-flex items-center gap-3 px-8 py-4 bg-white text-primary-600 rounded-2xl font-black text-lg shadow-2xl hover:shadow-3xl transform hover:-translate-y-1 transition-all duration-300">
+                            <i class="fas fa-apple-alt text-2xl group-hover:scale-110 transition-transform"></i>
+                            <span>ابدأ رحلتك الصحية</span>
+                            <i class="fas fa-arrow-left group-hover:translate-x-1 transition-transform"></i>
+                        </a>
+                        <a href="#why-section" class="group inline-flex items-center gap-3 px-8 py-4 bg-white/10 backdrop-blur-sm text-white rounded-2xl font-black text-lg border-2 border-white/30 hover:bg-white/20 transition-all duration-300">
+                            <i class="fas fa-book-open text-2xl"></i>
+                            <span>تعرف على البرنامج</span>
+                        </a>
+                    </div>
+
+                    <!-- Stats -->
+                    <div class="grid grid-cols-3 gap-4 pt-8">
+                        <div class="text-center p-4 bg-white/10 backdrop-blur-sm rounded-2xl border border-white/20">
+                            <div class="text-3xl font-black">12+</div>
+                            <div class="text-sm text-white/80 font-semibold">وجبة صحية</div>
+                        </div>
+                        <div class="text-center p-4 bg-white/10 backdrop-blur-sm rounded-2xl border border-white/20">
+                            <div class="text-3xl font-black">15+</div>
+                            <div class="text-sm text-white/80 font-semibold">تمرين</div>
+                        </div>
+                        <div class="text-center p-4 bg-white/10 backdrop-blur-sm rounded-2xl border border-white/20">
+                            <div class="text-3xl font-black">25+</div>
+                            <div class="text-sm text-white/80 font-semibold">نصيحة ذهبية</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Image -->
+                <div class="relative animate-float">
+                    <div class="absolute inset-0 bg-gradient-to-br from-yellow-400 to-orange-500 rounded-[3rem] blur-2xl opacity-50"></div>
+                    <img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?w=600" alt="طالب يذاكر بصحة" class="relative rounded-[3rem] shadow-2xl w-full transform hover:scale-105 transition-transform duration-500">
+                    
+                    <!-- Floating Cards -->
+                    <div class="absolute -top-6 -right-6 bg-white p-4 rounded-2xl shadow-2xl animate-bounce-slow">
+                        <div class="text-4xl mb-2">🏆</div>
+                        <div class="text-sm font-bold text-gray-800">نجاح مضمون</div>
+                    </div>
+                    <div class="absolute -bottom-6 -left-6 bg-white p-4 rounded-2xl shadow-2xl animate-bounce-slow" style="animation-delay: 1s;">
+                        <div class="text-4xl mb-2">💪</div>
+                        <div class="text-sm font-bold text-gray-800">صحة ممتازة</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Section -->
+    <section id="why-section" class="py-20 bg-white">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 animate-scale-in">
+                <div class="inline-flex items-center gap-2 px-4 py-2 bg-primary-100 text-primary-700 rounded-full font-bold mb-4">
+                    <i class="fas fa-lightbulb text-xl"></i>
+                    <span>لماذا نحن مميزون؟</span>
+                </div>
+                <h2 class="text-4xl lg:text-5xl font-black text-gray-900 mb-4">
+                    💡 لماذا الصحة مهمة للطالب؟
+                </h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    اكتشف كيف تؤثر العادات الصحية على أدائك الدراسي وحياتك اليومية
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Card 1 -->
+                <div class="group relative card-hover bg-gradient-to-br from-blue-50 to-blue-100 p-8 rounded-3xl border-2 border-blue-200">
+                    <div class="absolute top-4 right-4 w-16 h-16 bg-blue-500/10 rounded-2xl flex items-center justify-center">
+                        <i class="fas fa-brain text-3xl text-blue-600"></i>
+                    </div>
+                    <div class="pt-20">
+                        <h3 class="text-2xl font-black text-gray-900 mb-4">التركيز والانتباه</h3>
+                        <p class="text-gray-700 leading-relaxed mb-4">
+                            الدراسات العلمية تؤكد أن التغذية السليمة تزيد من قدرة الدماغ على التركيز بنسبة تصل إلى <span class="font-bold text-blue-600">40%</span>.
+                        </p>
+                        <button onclick="showInfoModal('focus')" class="flex items-center gap-2 text-blue-600 font-bold hover:gap-3 transition-all cursor-pointer">
+                            <span>اعرف المزيد</span>
+                            <i class="fas fa-arrow-left group-hover:translate-x-1 transition-transform"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="group relative card-hover bg-gradient-to-br from-green-50 to-green-100 p-8 rounded-3xl border-2 border-green-200">
+                    <div class="absolute top-4 right-4 w-16 h-16 bg-green-500/10 rounded-2xl flex items-center justify-center">
+                        <i class="fas fa-bolt text-3xl text-green-600"></i>
+                    </div>
+                    <div class="pt-20">
+                        <h3 class="text-2xl font-black text-gray-900 mb-4">الطاقة والنشاط</h3>
+                        <p class="text-gray-700 leading-relaxed mb-4">
+                            التمارين البسيطة والحركة المنتظمة تمنع الشعور بالكسل والخمول. <span class="font-bold text-green-600">5 دقائق فقط</span> كل ساعة تحدث فرقاً!
+                        </p>
+                        <button onclick="showInfoModal('energy')" class="flex items-center gap-2 text-green-600 font-bold hover:gap-3 transition-all cursor-pointer">
+                            <span>اعرف المزيد</span>
+                            <i class="fas fa-arrow-left group-hover:translate-x-1 transition-transform"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="group relative card-hover bg-gradient-to-br from-purple-50 to-purple-100 p-8 rounded-3xl border-2 border-purple-200">
+                    <div class="absolute top-4 right-4 w-16 h-16 bg-purple-500/10 rounded-2xl flex items-center justify-center">
+                        <i class="fas fa-smile text-3xl text-purple-600"></i>
+                    </div>
+                    <div class="pt-20">
+                        <h3 class="text-2xl font-black text-gray-900 mb-4">الصحة النفسية</h3>
+                        <p class="text-gray-700 leading-relaxed mb-4">
+                            العادات الصحية تساعدك على التحكم في التوتر والقلق. <span class="font-bold text-purple-600">الطالب السعيد هو طالب منتج!</span>
+                        </p>
+                        <button onclick="showInfoModal('mental')" class="flex items-center gap-2 text-purple-600 font-bold hover:gap-3 transition-all cursor-pointer">
+                            <span>اعرف المزيد</span>
+                            <i class="fas fa-arrow-left group-hover:translate-x-1 transition-transform"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="group relative card-hover bg-gradient-to-br from-orange-50 to-orange-100 p-8 rounded-3xl border-2 border-orange-200">
+                    <div class="absolute top-4 right-4 w-16 h-16 bg-orange-500/10 rounded-2xl flex items-center justify-center">
+                        <i class="fas fa-shield-alt text-3xl text-orange-600"></i>
+                    </div>
+                    <div class="pt-20">
+                        <h3 class="text-2xl font-black text-gray-900 mb-4">الوقاية من الأمراض</h3>
+                        <p class="text-gray-700 leading-relaxed mb-4">
+                            باتباع نصائحنا البسيطة، تحمي نفسك من المشاكل الصحية وتبني <span class="font-bold text-orange-600">جسماً قوياً</span>.
+                        </p>
+                        <button onclick="showInfoModal('prevention')" class="flex items-center gap-2 text-orange-600 font-bold hover:gap-3 transition-all cursor-pointer">
+                            <span>اعرف المزيد</span>
+                            <i class="fas fa-arrow-left group-hover:translate-x-1 transition-transform"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="relative py-20 overflow-hidden">
+        <div class="absolute inset-0 bg-gradient-to-br from-purple-600 via-blue-600 to-teal-600 animate-gradient"></div>
+        <div class="absolute inset-0 opacity-10">
+            <div class="absolute top-0 left-0 w-96 h-96 bg-white rounded-full blur-3xl animate-pulse-slow"></div>
+            <div class="absolute bottom-0 right-0 w-96 h-96 bg-white rounded-full blur-3xl animate-pulse-slow" style="animation-delay: 1.5s;"></div>
+        </div>
+
+        <div class="relative container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl lg:text-5xl font-black text-white mb-4">
+                    📊 إحصائيات مهمة
+                </h2>
+                <p class="text-xl text-white/90">أرقام تثبت أهمية الصحة للطالب</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="group relative p-8 bg-white/10 backdrop-blur-xl rounded-3xl border border-white/20 hover:bg-white/20 transition-all duration-300 card-hover">
+                    <div class="text-6xl font-black text-white mb-4 stat-number" data-target="85">0%</div>
+                    <p class="text-lg text-white/90 leading-relaxed">من الطلاب يشعرون بتحسن في التركيز بعد تناول وجبة صحية</p>
+                    <div class="absolute bottom-4 left-4 w-12 h-12 bg-white/20 rounded-full flex items-center justify-center">
+                        <i class="fas fa-chart-line text-white text-xl"></i>
+                    </div>
+                </div>
+
+                <div class="group relative p-8 bg-white/10 backdrop-blur-xl rounded-3xl border border-white/20 hover:bg-white/20 transition-all duration-300 card-hover">
+                    <div class="text-6xl font-black text-white mb-4 stat-number" data-target="70">0%</div>
+                    <p class="text-lg text-white/90 leading-relaxed">من طلاب المدارس لا يشربون كمية كافية من الماء يومياً</p>
+                    <div class="absolute bottom-4 left-4 w-12 h-12 bg-white/20 rounded-full flex items-center justify-center">
+                        <i class="fas fa-tint text-white text-xl"></i>
+                    </div>
+                </div>
+
+                <div class="group relative p-8 bg-white/10 backdrop-blur-xl rounded-3xl border border-white/20 hover:bg-white/20 transition-all duration-300 card-hover">
+                    <div class="text-6xl font-black text-white mb-4 stat-number" data-target="60">0%</div>
+                    <p class="text-lg text-white/90 leading-relaxed">من الطلاب لا يمارسون أي نشاط بدني أثناء المذاكرة</p>
+                    <div class="absolute bottom-4 left-4 w-12 h-12 bg-white/20 rounded-full flex items-center justify-center">
+                        <i class="fas fa-running text-white text-xl"></i>
+                    </div>
+                </div>
+
+                <div class="group relative p-8 bg-white/10 backdrop-blur-xl rounded-3xl border border-white/20 hover:bg-white/20 transition-all duration-300 card-hover">
+                    <div class="text-6xl font-black text-white mb-4 stat-number" data-target="80">0%</div>
+                    <p class="text-lg text-white/90 leading-relaxed">من الطلاب الناجحين ينامون 8 ساعات على الأقل</p>
+                    <div class="absolute bottom-4 left-4 w-12 h-12 bg-white/20 rounded-full flex items-center justify-center">
+                        <i class="fas fa-bed text-white text-xl"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Daily Schedule -->
+    <section class="py-20 bg-gray-50">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <div class="inline-flex items-center gap-2 px-4 py-2 bg-primary-100 text-primary-700 rounded-full font-bold mb-4">
+                    <i class="fas fa-calendar-alt text-xl"></i>
+                    <span>جدولك اليومي</span>
+                </div>
+                <h2 class="text-4xl lg:text-5xl font-black text-gray-900 mb-4">
+                    🗓️ برنامجك اليومي الصحي
+                </h2>
+            </div>
+
+            <div class="grid lg:grid-cols-3 gap-8">
+                <!-- Morning -->
+                <div class="group relative bg-gradient-to-br from-yellow-50 to-orange-50 p-8 rounded-3xl border-2 border-yellow-200 card-hover">
+                    <div class="absolute -top-6 right-8 w-16 h-16 bg-gradient-to-br from-yellow-400 to-orange-500 rounded-2xl shadow-lg flex items-center justify-center text-3xl transform group-hover:rotate-12 transition-transform">
+                        🌅
+                    </div>
+                    <div class="pt-12">
+                        <h3 class="text-2xl font-black text-gray-900 mb-2">الفترة الصباحية</h3>
+                        <p class="text-gray-600 font-bold mb-6">6 - 12 ظهراً</p>
+                        <ul class="space-y-3">
+                            <li class="flex items-start gap-3">
+                                <i class="fas fa-check-circle text-green-500 text-xl mt-1"></i>
+                                <span class="text-gray-700">استيقظ مبكراً واشرب كوب ماء</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i class="fas fa-check-circle text-green-500 text-xl mt-1"></i>
+                                <span class="text-gray-700">تناول فطور صحي (بيض، خبز كامل، فاكهة)</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i class="fas fa-check-circle text-green-500 text-xl mt-1"></i>
+                                <span class="text-gray-700">ابدأ المذاكرة بالمواد الصعبة</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i class="fas fa-check-circle text-green-500 text-xl mt-1"></i>
+                                <span class="text-gray-700">استراحة بعد ساعتين مع وجبة خفيفة</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Afternoon -->
+                <div class="group relative bg-gradient-to-br from-blue-50 to-cyan-50 p-8 rounded-3xl border-2 border-blue-200 card-hover">
+                    <div class="absolute -top-6 right-8 w-16 h-16 bg-gradient-to-br from-blue-400 to-cyan-500 rounded-2xl shadow-lg flex items-center justify-center text-3xl transform group-hover:rotate-12 transition-transform">
+                        🌞
+                    </div>
+                    <div class="pt-12">
+                        <h3 class="text-2xl font-black text-gray-900 mb-2">فترة الظهيرة</h3>
+                        <p class="text-gray-600 font-bold mb-6">12 - 6 مساءً</p>
+                        <ul class="space-y-3">
+                            <li class="flex items-start gap-3">
+                                <i class="fas fa-check-circle text-green-500 text-xl mt-1"></i>
+                                <span class="text-gray-700">غداء متوازن (بروتين، خضروات، كربوهيدرات)</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i class="fas fa-check-circle text-green-500 text-xl mt-1"></i>
+                                <span class="text-gray-700">قيلولة قصيرة 20 دقيقة</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i class="fas fa-check-circle text-green-500 text-xl mt-1"></i>
+                                <span class="text-gray-700">مذاكرة المواد الأسهل</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i class="fas fa-check-circle text-green-500 text-xl mt-1"></i>
+                                <span class="text-gray-700">شرب الماء بانتظام</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Evening -->
+                <div class="group relative bg-gradient-to-br from-purple-50 to-indigo-50 p-8 rounded-3xl border-2 border-purple-200 card-hover">
+                    <div class="absolute -top-6 right-8 w-16 h-16 bg-gradient-to-br from-purple-400 to-indigo-500 rounded-2xl shadow-lg flex items-center justify-center text-3xl transform group-hover:rotate-12 transition-transform">
+                        🌙
+                    </div>
+                    <div class="pt-12">
+                        <h3 class="text-2xl font-black text-gray-900 mb-2">الفترة المسائية</h3>
+                        <p class="text-gray-600 font-bold mb-6">6 - 10 مساءً</p>
+                        <ul class="space-y-3">
+                            <li class="flex items-start gap-3">
+                                <i class="fas fa-check-circle text-green-500 text-xl mt-1"></i>
+                                <span class="text-gray-700">نشاط بدني خفيف (مشي، تمارين)</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i class="fas fa-check-circle text-green-500 text-xl mt-1"></i>
+                                <span class="text-gray-700">عشاء خفيف</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i class="fas fa-check-circle text-green-500 text-xl mt-1"></i>
+                                <span class="text-gray-700">مراجعة سريعة لما تم دراسته</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i class="fas fa-check-circle text-green-500 text-xl mt-1"></i>
+                                <span class="text-gray-700">ابتعد عن الشاشات قبل النوم بساعة</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Success Stories -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <div class="inline-flex items-center gap-2 px-4 py-2 bg-yellow-100 text-yellow-700 rounded-full font-bold mb-4">
+                    <i class="fas fa-trophy text-xl"></i>
+                    <span>قصص نجاح حقيقية</span>
+                </div>
+                <h2 class="text-4xl lg:text-5xl font-black text-gray-900 mb-4">
+                    🎓 قصص نجاح طلابنا
+                </h2>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Story 1 -->
+                <div class="group bg-gradient-to-br from-white to-gray-50 p-8 rounded-3xl shadow-lg hover:shadow-2xl transition-all duration-300 card-hover border-2 border-gray-100">
+                    <div class="flex items-center gap-4 mb-6">
+                        <img src="images/mohamed.webp" alt="محمد" class="w-20 h-20 rounded-full ring-4 ring-primary-200 object-cover">
+                        <div>
+                            <h3 class="text-xl font-black text-gray-900">محمد علي</h3>
+                            <p class="text-primary-600 font-bold">الصف الثالث الإعدادي</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-700 leading-relaxed mb-6 italic">
+                        "كنت دائماً متعب ومش قادر أركز في المذاكرة. لما بدأت أتبع النصائح الصحية اللي في الموقع ده، حياتي اتغيرت! دلوقتي بقدر أذاكر لساعات طويلة من غير ما أتعب!"
+                    </p>
+                    <div class="flex items-center gap-1 text-yellow-400 text-2xl">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                </div>
+
+                <!-- Story 2 -->
+                <div class="group bg-gradient-to-br from-white to-gray-50 p-8 rounded-3xl shadow-lg hover:shadow-2xl transition-all duration-300 card-hover border-2 border-gray-100">
+                    <div class="flex items-center gap-4 mb-6">
+                        <img src="images/salma.webp" alt="سلمى" class="w-20 h-20 rounded-full ring-4 ring-pink-200 object-cover">
+                        <div>
+                            <h3 class="text-xl font-black text-gray-900">سلمى أحمد</h3>
+                            <p class="text-pink-600 font-bold">الصف الثاني الإعدادي</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-700 leading-relaxed mb-6 italic">
+                        "كنت بعاني من الصداع الدائم بسبب المذاكرة الطويلة. التمارين البسيطة للرقبة والعين ساعدتني جداً، والوجبات الصحية خلتني أحس بفرق كبير في طاقتي."
+                    </p>
+                    <div class="flex items-center gap-1 text-yellow-400 text-2xl">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                </div>
+
+                <!-- Story 3 -->
+                <div class="group bg-gradient-to-br from-white to-gray-50 p-8 rounded-3xl shadow-lg hover:shadow-2xl transition-all duration-300 card-hover border-2 border-gray-100">
+                    <div class="flex items-center gap-4 mb-6">
+                        <img src="images/youssef.webp" alt="يوسف" class="w-20 h-20 rounded-full ring-4 ring-blue-200 object-cover">
+                        <div>
+                            <h3 class="text-xl font-black text-gray-900">يوسف حسن</h3>
+                            <p class="text-blue-600 font-bold">الصف الأول الإعدادي</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-700 leading-relaxed mb-6 italic">
+                        "الوجبات الصحية لذيذة وسهلة! أمي بقت تعملهم ليا كل يوم وأنا حاسس بفرق كبير في تركيزي ونشاطي. شكراً للموقع الرائع ده!"
+                    </p>
+                    <div class="flex items-center gap-1 text-yellow-400 text-2xl">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Goals Section -->
+    <section class="py-20 bg-gradient-to-br from-gray-900 to-gray-800 text-white">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <div class="inline-flex items-center gap-2 px-4 py-2 bg-white/10 backdrop-blur-sm border border-white/20 rounded-full font-bold mb-4">
+                    <i class="fas fa-bullseye text-xl"></i>
+                    <span>أهدافنا الاستراتيجية</span>
+                </div>
+                <h2 class="text-4xl lg:text-5xl font-black mb-4">
+                    🎯 أهدافنا
+                </h2>
+                <p class="text-xl text-white/80 max-w-2xl mx-auto">
+                    نحن هنا لمساعدتك على تحقيق التوازن المثالي بين الدراسة والصحة
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-5xl mx-auto">
+                <div class="group flex items-start gap-4 p-6 bg-white/5 backdrop-blur-sm rounded-2xl border border-white/10 hover:bg-white/10 transition-all duration-300">
+                    <div class="flex-shrink-0 w-12 h-12 bg-gradient-to-br from-green-400 to-green-600 rounded-xl flex items-center justify-center text-2xl">
+                        ✅
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-black mb-2">تحقيق التوازن</h3>
+                        <p class="text-white/70">بين الدراسة والصحة الجيدة</p>
+                    </div>
+                </div>
+
+                <div class="group flex items-start gap-4 p-6 bg-white/5 backdrop-blur-sm rounded-2xl border border-white/10 hover:bg-white/10 transition-all duration-300">
+                    <div class="flex-shrink-0 w-12 h-12 bg-gradient-to-br from-blue-400 to-blue-600 rounded-xl flex items-center justify-center text-2xl">
+                        ✅
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-black mb-2">عادات صحية مستدامة</h3>
+                        <p class="text-white/70">تستمر معك طوال حياتك</p>
+                    </div>
+                </div>
+
+                <div class="group flex items-start gap-4 p-6 bg-white/5 backdrop-blur-sm rounded-2xl border border-white/10 hover:bg-white/10 transition-all duration-300">
+                    <div class="flex-shrink-0 w-12 h-12 bg-gradient-to-br from-purple-400 to-purple-600 rounded-xl flex items-center justify-center text-2xl">
+                        ✅
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-black mb-2">تحسين الأداء الدراسي</h3>
+                        <p class="text-white/70">بطريقة طبيعية وفعالة</p>
+                    </div>
+                </div>
+
+                <div class="group flex items-start gap-4 p-6 bg-white/5 backdrop-blur-sm rounded-2xl border border-white/10 hover:bg-white/10 transition-all duration-300">
+                    <div class="flex-shrink-0 w-12 h-12 bg-gradient-to-br from-yellow-400 to-yellow-600 rounded-xl flex items-center justify-center text-2xl">
+                        ✅
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-black mb-2">حياة مدرسية سعيدة</h3>
+                        <p class="text-white/70">استمتع بالدراسة مع صحة ممتازة</p>
+                    </div>
+                </div>
+
+                <div class="group flex items-start gap-4 p-6 bg-white/5 backdrop-blur-sm rounded-2xl border border-white/10 hover:bg-white/10 transition-all duration-300 lg:col-span-2">
+                    <div class="flex-shrink-0 w-12 h-12 bg-gradient-to-br from-orange-400 to-orange-600 rounded-xl flex items-center justify-center text-2xl">
+                        ✅
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-black mb-2">مستقبل مشرق</h3>
+                        <p class="text-white/70">بناء أساس قوي لحياتك المستقبلية</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="relative py-20 overflow-hidden">
+        <div class="absolute inset-0 bg-gradient-to-r from-primary-600 via-green-600 to-teal-600 animate-gradient"></div>
+        <div class="absolute inset-0 opacity-20">
+            <div class="absolute top-1/2 left-1/4 w-64 h-64 bg-white rounded-full blur-3xl"></div>
+            <div class="absolute top-1/3 right-1/4 w-96 h-96 bg-white rounded-full blur-3xl"></div>
+        </div>
+
+        <div class="relative container mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-4xl lg:text-6xl font-black text-white mb-6">
+                جاهز للبدء؟ 🚀
+            </h2>
+            <p class="text-xl lg:text-2xl text-white/90 mb-12 max-w-2xl mx-auto">
+                ابدأ رحلتك الصحية اليوم واكتشف الفرق!
+            </p>
+            <div class="flex flex-wrap gap-6 justify-center">
+                <a href="meals.html" class="group inline-flex items-center gap-3 px-10 py-5 bg-white text-primary-600 rounded-2xl font-black text-xl shadow-2xl hover:shadow-3xl transform hover:-translate-y-2 transition-all duration-300">
+                    <i class="fas fa-utensils text-2xl group-hover:rotate-12 transition-transform"></i>
+                    <span>استكشف الوجبات الصحية</span>
+                    <i class="fas fa-arrow-left group-hover:translate-x-2 transition-transform"></i>
+                </a>
+                <a href="exercises.html" class="group inline-flex items-center gap-3 px-10 py-5 bg-white/10 backdrop-blur-sm text-white rounded-2xl font-black text-xl border-2 border-white/30 hover:bg-white/20 transition-all duration-300">
+                    <i class="fas fa-dumbbell text-2xl"></i>
+                    <span>شاهد التمارين</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white pt-20 pb-10">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-3 gap-12 mb-12">
+                <!-- Column 1 -->
+                <div>
+                    <div class="flex items-center gap-3 mb-6">
+                        <div class="w-28 h-28  from-primary-500 to-secondary-500 rounded-2xl flex items-center justify-center text-2xl">
+                            <img src="images/logo.webp" alt="شعار الموقع" class="w-24 h-24 object-contain">
+                        </div>
+                        <h3 class="text-2xl font-black">دليل الحياة الصحية</h3>
+                    </div>
+                    <p class="text-gray-400 leading-relaxed">
+                        موقع تعليمي يهدف إلى مساعدة طلاب المرحلة الإعدادية على تحقيق التوازن بين النجاح الدراسي والصحة الجيدة.
+                    </p>
+                </div>
+
+                <!-- Column 2 -->
+                <div>
+                    <h3 class="text-xl font-black mb-6">روابط سريعة</h3>
+                    <ul class="space-y-3">
+                        <li><a href="index.html" class="text-gray-400 hover:text-primary-400 transition-colors flex items-center gap-2">
+                            <i class="fas fa-chevron-left text-xs"></i>
+                            <span>الرئيسية</span>
+                        </a></li>
+                        <li><a href="meals.html" class="text-gray-400 hover:text-primary-400 transition-colors flex items-center gap-2">
+                            <i class="fas fa-chevron-left text-xs"></i>
+                            <span>الوجبات الصحية</span>
+                        </a></li>
+                        <li><a href="exercises.html" class="text-gray-400 hover:text-primary-400 transition-colors flex items-center gap-2">
+                            <i class="fas fa-chevron-left text-xs"></i>
+                            <span>التمارين</span>
+                        </a></li>
+                        <li><a href="tips.html" class="text-gray-400 hover:text-primary-400 transition-colors flex items-center gap-2">
+                            <i class="fas fa-chevron-left text-xs"></i>
+                            <span>النصائح</span>
+                        </a></li>
+                        <li><a href="contact.html" class="text-gray-400 hover:text-primary-400 transition-colors flex items-center gap-2">
+                            <i class="fas fa-chevron-left text-xs"></i>
+                            <span>تواصل معنا</span>
+                        </a></li>
+                    </ul>
+                </div>
+
+                <!-- Column 3 -->
+                <div>
+                    <h3 class="text-xl font-black mb-6">رؤيتنا</h3>
+                    <p class="text-gray-400 leading-relaxed mb-6">
+                        بناء جيل من الطلاب الأصحاء المتفوقين الذين يدركون أهمية الصحة في رحلتهم التعليمية.
+                    </p>
+                    <div class="flex gap-3">
+                        <a href="https://www.facebook.com/abdullah.soliman.329839" class="w-12 h-12 bg-gray-800 hover:bg-blue-600 rounded-xl flex items-center justify-center transition-colors" target="_blank">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="https://x.com/Lawyer_RIP" class="w-12 h-12 bg-gray-800 hover:bg-sky-400 rounded-xl flex items-center justify-center transition-colors" target="_blank">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="https://www.instagram.com/as__.__1?igsh=ODd0aGpmYXU5bWtz&utm_source=qr" class="w-12 h-12 bg-gray-800 hover:bg-purple-600 rounded-xl flex items-center justify-center transition-colors" target="_blank">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="border-t border-gray-800 pt-8 text-center">
+                <p class="text-gray-400 mb-2">
+                    © 2026 جميع الحقوق محفوظة لـ: <strong class="text-white">عبدالله سليمان</strong>
+                </p>
+                <p class="text-sm text-gray-500 mb-3">
+                    مشروع تعليمي مقدم لمسابقة مواقع الويب - المرحلة الإعدادية
+                </p>
+                <p class="text-lg font-bold text-primary-400">
+                    💪 "النجاح يبدأ بجسم صحي وعقل سليم"
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Info Modal -->
+    <div id="infoModal" class="hidden fixed inset-0 bg-black bg-opacity-50 z-50 flex items-center justify-center p-4">
+        <div class="bg-white rounded-3xl shadow-2xl max-w-3xl w-full max-h-[90vh] overflow-y-auto animate-scale-in">
+            <div class="sticky top-0 bg-gradient-to-r from-primary-600 to-primary-500 text-white p-6 rounded-t-3xl flex items-center justify-between z-10">
+                <h3 id="infoModalTitle" class="text-2xl font-black"></h3>
+                <button onclick="closeInfoModal()" class="w-10 h-10 bg-white/20 hover:bg-white/30 rounded-xl flex items-center justify-center transition-colors">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div id="infoModalContent" class="p-8"></div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script>
+        // Mobile Menu Toggle
+        document.getElementById('mobile-menu-btn').addEventListener('click', function() {
+            const menu = document.getElementById('mobile-menu');
+            menu.classList.toggle('hidden');
+        });
+
+        // Smooth Scroll
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth' });
+                }
+            });
+        });
+
+        // Animate stats on scroll
+        const stats = document.querySelectorAll('.stat-number');
+        const observerOptions = {
+            threshold: 0.5
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    const target = parseInt(entry.target.getAttribute('data-target'));
+                    animateNumber(entry.target, target);
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+
+        stats.forEach(stat => observer.observe(stat));
+
+        function animateNumber(element, target) {
+            let current = 0;
+            const increment = target / 50;
+            const timer = setInterval(() => {
+                current += increment;
+                if (current >= target) {
+                    element.textContent = target + '%';
+                    clearInterval(timer);
+                } else {
+                    element.textContent = Math.floor(current) + '%';
+                }
+            }, 30);
+        }
+
+        // Info Modal Data
+        const infoData = {
+            'focus': {
+                title: '🧠 التركيز والانتباه',
+                content: `
+                    <div class="space-y-6">
+                        <div class="p-6 bg-blue-50 rounded-2xl border-2 border-blue-200">
+                            <h4 class="text-xl font-black text-gray-900 mb-4">كيف تؤثر التغذية على التركيز؟</h4>
+                            <p class="text-gray-800 leading-relaxed mb-4">
+                                الدماغ يستهلك حوالي 20% من طاقة الجسم على الرغم من أنه يمثل فقط 2% من وزن الجسم! لذلك، ما تأكله يؤثر بشكل مباشر على قدرتك على التفكير والتركيز.
+                            </p>
+                            <p class="text-gray-800 leading-relaxed">
+                                الأطعمة الغنية بالأوميجا 3 مثل المكسرات والأسماك تحسن وظائف الدماغ والذاكرة. كما أن الفواكه والخضروات توفر مضادات الأكسدة التي تحمي خلايا الدماغ من التلف.
+                            </p>
+                        </div>
+
+                        <div class="p-6 bg-green-50 rounded-2xl border-2 border-green-200">
+                            <h4 class="text-xl font-black text-gray-900 mb-4">نصائح لتحسين التركيز:</h4>
+                            <ul class="space-y-3">
+                                <li class="flex items-start gap-3">
+                                    <i class="fas fa-check-circle text-green-500 text-xl mt-1"></i>
+                                    <span class="text-gray-800">تناول وجبة فطور غنية بالبروتين والكربوهيدرات المعقدة</span>
+                                </li>
+                                <li class="flex items-start gap-3">
+                                    <i class="fas fa-check-circle text-green-500 text-xl mt-1"></i>
+                                    <span class="text-gray-800">اشرب الماء بانتظام - الجفاف يقلل التركيز بنسبة 30%</span>
+                                </li>
+                                <li class="flex items-start gap-3">
+                                    <i class="fas fa-check-circle text-green-500 text-xl mt-1"></i>
+                                    <span class="text-gray-800">تناول وجبات خفيفة صحية كل 2-3 ساعات</span>
+                                </li>
+                                <li class="flex items-start gap-3">
+                                    <i class="fas fa-check-circle text-green-500 text-xl mt-1"></i>
+                                    <span class="text-gray-800">تجنب السكريات المصنعة التي تسبب هبوط مفاجئ في الطاقة</span>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <div class="p-6 bg-yellow-50 rounded-2xl border-2 border-yellow-200">
+                            <h4 class="text-xl font-black text-gray-900 mb-4">💡 هل تعلم؟</h4>
+                            <p class="text-gray-800 leading-relaxed">
+                                الدراسات أثبتت أن الطلاب الذين يتناولون وجبة فطور صحية يحصلون على درجات أعلى بنسبة 25% مقارنة بمن يهملون وجبة الفطور!
+                            </p>
+                        </div>
+                    </div>
+                `
+            },
+            'energy': {
+                title: '⚡ الطاقة والنشاط',
+                content: `
+                    <div class="space-y-6">
+                        <div class="p-6 bg-green-50 rounded-2xl border-2 border-green-200">
+                            <h4 class="text-xl font-black text-gray-900 mb-4">لماذا تشعر بالتعب أثناء المذاكرة؟</h4>
+                            <p class="text-gray-800 leading-relaxed mb-4">
+                                الجلوس لفترات طويلة يقلل من تدفق الدم إلى العضلات والدماغ، مما يسبب الشعور بالخمول والتعب. الحركة المنتظمة تعيد تنشيط الدورة الدموية وتزيد من مستويات الطاقة.
+                            </p>
+                            <p class="text-gray-800 leading-relaxed">
+                                الأبحاث تؤكد أن 5 دقائق فقط من الحركة كل ساعة يمكن أن تزيد من إنتاجيتك بنسبة 40%!
+                            </p>
+                        </div>
+
+                        <div class="p-6 bg-blue-50 rounded-2xl border-2 border-blue-200">
+                            <h4 class="text-xl font-black text-gray-900 mb-4">تمارين بسيطة لزيادة الطاقة:</h4>
+                            <ul class="space-y-3">
+                                <li class="flex items-start gap-3">
+                                    <i class="fas fa-dumbbell text-blue-500 text-xl mt-1"></i>
+                                    <span class="text-gray-800">قف وتمدد لمدة دقيقة واحدة كل 30 دقيقة</span>
+                                </li>
+                                <li class="flex items-start gap-3">
+                                    <i class="fas fa-dumbbell text-blue-500 text-xl mt-1"></i>
+                                    <span class="text-gray-800">اصعد السلالم بدلاً من المصعد</span>
+                                </li>
+                                <li class="flex items-start gap-3">
+                                    <i class="fas fa-dumbbell text-blue-500 text-xl mt-1"></i>
+                                    <span class="text-gray-800">امشِ في المكان لمدة 2-3 دقائق</span>
+                                </li>
+                                <li class="flex items-start gap-3">
+                                    <i class="fas fa-dumbbell text-blue-500 text-xl mt-1"></i>
+                                    <span class="text-gray-800">قم بتمارين التنفس العميق - 5 أنفاس عميقة</span>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <div class="p-6 bg-orange-50 rounded-2xl border-2 border-orange-200">
+                            <h4 class="text-xl font-black text-gray-900 mb-4">أطعمة تمنحك طاقة مستدامة:</h4>
+                            <p class="text-gray-800 leading-relaxed">
+                                اختر الكربوهيدرات المعقدة مثل الشوفان والخبز الكامل والفواكه. هذه الأطعمة تطلق الطاقة ببطء وتبقيك نشيطاً لساعات طويلة، على عكس السكريات البسيطة التي تعطي طاقة سريعة لكنها تختفي بسرعة.
+                            </p>
+                        </div>
+                    </div>
+                `
+            },
+            'mental': {
+                title: '😊 الصحة النفسية',
+                content: `
+                    <div class="space-y-6">
+                        <div class="p-6 bg-purple-50 rounded-2xl border-2 border-purple-200">
+                            <h4 class="text-xl font-black text-gray-900 mb-4">العلاقة بين الصحة الجسدية والنفسية</h4>
+                            <p class="text-gray-800 leading-relaxed mb-4">
+                                الجسم السليم في العقل السليم - هذه المقولة صحيحة علمياً! عندما تعتني بجسمك من خلال التغذية السليمة والحركة، يفرز دماغك هرمونات السعادة مثل السيروتونين والإندورفين.
+                            </p>
+                            <p class="text-gray-800 leading-relaxed">
+                                هذه الهرمونات تحسن مزاجك، تقلل التوتر، وتساعدك على التعامل بشكل أفضل مع ضغوط الدراسة والامتحانات.
+                            </p>
+                        </div>
+
+                        <div class="p-6 bg-pink-50 rounded-2xl border-2 border-pink-200">
+                            <h4 class="text-xl font-black text-gray-900 mb-4">كيف تحافظ على صحتك النفسية؟</h4>
+                            <ul class="space-y-3">
+                                <li class="flex items-start gap-3">
+                                    <i class="fas fa-heart text-pink-500 text-xl mt-1"></i>
+                                    <span class="text-gray-800">خذ فترات راحة منتظمة - لا تذاكر لأكثر من ساعتين متواصلتين</span>
+                                </li>
+                                <li class="flex items-start gap-3">
+                                    <i class="fas fa-heart text-pink-500 text-xl mt-1"></i>
+                                    <span class="text-gray-800">مارس هواية تحبها يومياً ولو لـ 15 دقيقة</span>
+                                </li>
+                                <li class="flex items-start gap-3">
+                                    <i class="fas fa-heart text-pink-500 text-xl mt-1"></i>
+                                    <span class="text-gray-800">تحدث مع عائلتك وأصدقائك عن مشاعرك</span>
+                                </li>
+                                <li class="flex items-start gap-3">
+                                    <i class="fas fa-heart text-pink-500 text-xl mt-1"></i>
+                                    <span class="text-gray-800">نم 8 ساعات على الأقل - النوم الجيد ضروري للصحة النفسية</span>
+                                </li>
+                                <li class="flex items-start gap-3">
+                                    <i class="fas fa-heart text-pink-500 text-xl mt-1"></i>
+                                    <span class="text-gray-800">تجنب الكافيين الزائد - يزيد من القلق والتوتر</span>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <div class="p-6 bg-indigo-50 rounded-2xl border-2 border-indigo-200">
+                            <h4 class="text-xl font-black text-gray-900 mb-4">🎯 تذكر دائماً</h4>
+                            <p class="text-gray-800 leading-relaxed">
+                                النجاح الدراسي مهم، لكن صحتك النفسية أهم! الطالب السعيد والمتوازن نفسياً هو أكثر قدرة على التفوق والإبداع. لا تضغط على نفسك أكثر من اللازم، واحرص على التوازن بين الدراسة والراحة.
+                            </p>
+                        </div>
+                    </div>
+                `
+            },
+            'prevention': {
+                title: '🛡️ الوقاية من الأمراض',
+                content: `
+                    <div class="space-y-6">
+                        <div class="p-6 bg-orange-50 rounded-2xl border-2 border-orange-200">
+                            <h4 class="text-xl font-black text-gray-900 mb-4">لماذا الوقاية أفضل من العلاج؟</h4>
+                            <p class="text-gray-800 leading-relaxed mb-4">
+                                بناء جهاز مناعة قوي من خلال التغذية السليمة والعادات الصحية يحميك من الأمراض الشائعة مثل نزلات البرد، الإنفلونزا، والالتهابات المختلفة.
+                            </p>
+                            <p class="text-gray-800 leading-relaxed">
+                                الطلاب الذين يتبعون نمط حياة صحي يتغيبون عن المدرسة بنسبة أقل بـ 50% مقارنة بغيرهم!
+                            </p>
+                        </div>
+
+                        <div class="p-6 bg-red-50 rounded-2xl border-2 border-red-200">
+                            <h4 class="text-xl font-black text-gray-900 mb-4">عادات تقوي مناعتك:</h4>
+                            <ul class="space-y-3">
+                                <li class="flex items-start gap-3">
+                                    <i class="fas fa-shield-virus text-red-500 text-xl mt-1"></i>
+                                    <span class="text-gray-800">تناول الفواكه والخضروات الملونة يومياً - كل لون يحتوي على فيتامينات مختلفة</span>
+                                </li>
+                                <li class="flex items-start gap-3">
+                                    <i class="fas fa-shield-virus text-red-500 text-xl mt-1"></i>
+                                    <span class="text-gray-800">اغسل يديك بانتظام خاصة قبل الأكل وبعد استخدام دورة المياه</span>
+                                </li>
+                                <li class="flex items-start gap-3">
+                                    <i class="fas fa-shield-virus text-red-500 text-xl mt-1"></i>
+                                    <span class="text-gray-800">احصل على قسط كافٍ من النوم - جهازك المناعي يتجدد أثناء النوم</span>
+                                </li>
+                                <li class="flex items-start gap-3">
+                                    <i class="fas fa-shield-virus text-red-500 text-xl mt-1"></i>
+                                    <span class="text-gray-800">تجنب لمس وجهك بأيدي غير نظيفة</span>
+                                </li>
+                                <li class="flex items-start gap-3">
+                                    <i class="fas fa-shield-virus text-red-500 text-xl mt-1"></i>
+                                    <span class="text-gray-800">مارس الرياضة بانتظام - تقوي المناعة بشكل كبير</span>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <div class="p-6 bg-teal-50 rounded-2xl border-2 border-teal-200">
+                            <h4 class="text-xl font-black text-gray-900 mb-4">أطعمة تقوي المناعة:</h4>
+                            <p class="text-gray-800 leading-relaxed mb-4">
+                                <strong>فيتامين C:</strong> البرتقال، الليمون، الفراولة، الفلفل الأحمر<br>
+                                <strong>فيتامين D:</strong> السمك، البيض، الحليب المدعم<br>
+                                <strong>الزنك:</strong> اللحوم، المكسرات، الحبوب الكاملة<br>
+                                <strong>البروبيوتيك:</strong> الزبادي، اللبن الرائب
+                            </p>
+                            <p class="text-gray-800 leading-relaxed font-bold">
+                                💪 تنوع غذائك = قوة مناعتك!
+                            </p>
+                        </div>
+                    </div>
+                `
+            }
+        };
+
+        function showInfoModal(type) {
+            const modal = document.getElementById('infoModal');
+            const title = document.getElementById('infoModalTitle');
+            const content = document.getElementById('infoModalContent');
+            
+            const data = infoData[type];
+            title.textContent = data.title;
+            content.innerHTML = data.content;
+            
+            modal.classList.remove('hidden');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeInfoModal() {
+            const modal = document.getElementById('infoModal');
+            modal.classList.add('hidden');
+            document.body.style.overflow = 'auto';
+        }
+
+        // Close modal on click outside
+        document.addEventListener('DOMContentLoaded', function() {
+            const modal = document.getElementById('infoModal');
+            if (modal) {
+                modal.addEventListener('click', function(e) {
+                    if (e.target === this) {
+                        closeInfoModal();
+                    }
+                });
+            }
+        });
+
+        // Close modal on ESC key
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape') {
+                closeInfoModal();
+            }
+        });
+    </script>
+
+    <script src="JS/script.js"></script>
+</body>
+</html>

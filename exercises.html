@@ -1,0 +1,1230 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="تمارين بسيطة وفعالة للطلاب - حافظ على نشاطك وتركيزك">
+    <title>التمارين - دليل الحياة الصحية للطلاب</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800;900&display=swap" rel="stylesheet">
+    
+    <!-- Google fonts offline -->
+    <link href="Fonts/Myfont.ttf" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <!-- File Offline -->
+    <link rel="stylesheet" href="CSS/Abdo.css">
+
+    <!-- Tailwind Config -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'cairo': ['Cairo', 'sans-serif'],
+                    },
+                    colors: {
+                        primary: {
+                            50: '#e8f5e9',
+                            100: '#c8e6c9',
+                            200: '#a5d6a7',
+                            300: '#81c784',
+                            400: '#66bb6a',
+                            500: '#4caf50',
+                            600: '#43a047',
+                            700: '#388e3c',
+                            800: '#2e7d32',
+                            900: '#1b5e20',
+                        },
+                        secondary: {
+                            50: '#fff3e0',
+                            100: '#ffe0b2',
+                            200: '#ffcc80',
+                            300: '#ffb74d',
+                            400: '#ffa726',
+                            500: '#ff9800',
+                            600: '#fb8c00',
+                            700: '#f57c00',
+                            800: '#ef6c00',
+                            900: '#e65100',
+                        },
+                    },
+                    animation: {
+                        'gradient': 'gradient 8s linear infinite',
+                        'float': 'float 6s ease-in-out infinite',
+                        'pulse-slow': 'pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+                        'bounce-slow': 'bounce 2s infinite',
+                        'slide-up': 'slideUp 0.5s ease-out',
+                        'slide-down': 'slideDown 0.5s ease-out',
+                        'scale-in': 'scaleIn 0.5s ease-out',
+                    },
+                    keyframes: {
+                        gradient: {
+                            '0%, 100%': { backgroundPosition: '0% 50%' },
+                            '50%': { backgroundPosition: '100% 50%' },
+                        },
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0px)' },
+                            '50%': { transform: 'translateY(-20px)' },
+                        },
+                        slideUp: {
+                            '0%': { transform: 'translateY(100px)', opacity: '0' },
+                            '100%': { transform: 'translateY(0)', opacity: '1' },
+                        },
+                        slideDown: {
+                            '0%': { transform: 'translateY(-100px)', opacity: '0' },
+                            '100%': { transform: 'translateY(0)', opacity: '1' },
+                        },
+                        scaleIn: {
+                            '0%': { transform: 'scale(0.9)', opacity: '0' },
+                            '100%': { transform: 'scale(1)', opacity: '1' },
+                        },
+                    },
+                }
+            }
+        }
+    </script>
+    
+    <style>
+        body {
+            font-family: 'Cairo', sans-serif;
+        }
+        
+        .gradient-text {
+            background: linear-gradient(135deg, #4caf50, #2196f3);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .card-hover {
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        
+        .card-hover:hover {
+            transform: translateY(-10px) scale(1.02);
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.15);
+        }
+        
+        @keyframes gradient {
+            0%, 100% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+        }
+        
+        .animate-gradient {
+            background-size: 200% 200%;
+            animation: gradient 8s ease infinite;
+        }
+    </style>
+</head>
+<body class="bg-gradient-to-br from-gray-50 via-white to-gray-100">
+
+    <!-- Header -->
+    <header class="sticky top-0 z-50 bg-white/80 backdrop-blur-xl shadow-lg border-b border-gray-100 animate-slide-down">
+        <nav class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <!-- Logo -->
+                <div class="flex items-center gap-3 group">
+                    <div class="relative">
+                        <img src="images/logo.webp" alt="شعار الموقع" class="relative w-16 h-16 rounded-2xl shadow-lg transform group-hover:scale-110 transition-transform duration-300">
+                    </div>
+                    <div>
+                        <h1 class="text-2xl font-black gradient-text">دليل الحياة الصحية</h1>
+                        <p class="text-xs text-gray-500 font-semibold">للطلاب الأصحاء المتفوقين</p>
+                    </div>
+                </div>
+
+                <!-- Desktop Navigation -->
+                <div class="hidden lg:flex items-center gap-2">
+                    <a href="index.html" class="px-6 py-3 text-gray-700 hover:text-primary-600 rounded-xl font-bold hover:bg-primary-50 transition-all duration-300">
+                        <i class="fas fa-home ml-2"></i>
+                        الرئيسية
+                    </a>
+                    <a href="meals.html" class="px-6 py-3 text-gray-700 hover:text-primary-600 rounded-xl font-bold hover:bg-primary-50 transition-all duration-300">
+                        <i class="fas fa-utensils ml-2"></i>
+                        وجبات صحية
+                    </a>
+                    <a href="exercises.html" class="relative px-6 py-3 text-white bg-gradient-to-r from-primary-600 to-primary-500 rounded-xl font-bold shadow-lg hover:shadow-xl transform hover:-translate-y-0.5 transition-all duration-300">
+                        <i class="fas fa-dumbbell ml-2"></i>
+                        التمارين
+                    </a>
+                    <a href="tips.html" class="px-6 py-3 text-gray-700 hover:text-primary-600 rounded-xl font-bold hover:bg-primary-50 transition-all duration-300">
+                        <i class="fas fa-lightbulb ml-2"></i>
+                        النصائح
+                    </a>
+                    <a href="contact.html" class="px-6 py-3 text-white bg-gradient-to-r from-secondary-600 to-secondary-500 rounded-xl font-bold shadow-lg hover:shadow-xl transform hover:-translate-y-0.5 transition-all duration-300">
+                        <i class="fas fa-envelope ml-2"></i>
+                        تواصل معنا
+                    </a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-btn" class="lg:hidden p-3 rounded-xl bg-primary-100 text-primary-700 hover:bg-primary-200 transition-colors">
+                    <i class="fas fa-bars text-xl"></i>
+                </button>
+            </div>
+
+            <!-- Mobile Navigation -->
+            <div id="mobile-menu" class="hidden lg:hidden pb-4 animate-slide-down">
+                <div class="flex flex-col gap-2">
+                    <a href="index.html" class="px-6 py-3 text-gray-700 hover:bg-primary-50 rounded-xl font-bold">
+                        <i class="fas fa-home ml-2"></i>
+                        الرئيسية
+                    </a>
+                    <a href="meals.html" class="px-6 py-3 text-gray-700 hover:bg-primary-50 rounded-xl font-bold">
+                        <i class="fas fa-utensils ml-2"></i>
+                        وجبات صحية
+                    </a>
+                    <a href="exercises.html" class="px-6 py-3 text-white bg-gradient-to-r from-primary-600 to-primary-500 rounded-xl font-bold">
+                        <i class="fas fa-dumbbell ml-2"></i>
+                        التمارين
+                    </a>
+                    <a href="tips.html" class="px-6 py-3 text-gray-700 hover:bg-primary-50 rounded-xl font-bold">
+                        <i class="fas fa-lightbulb ml-2"></i>
+                        النصائح
+                    </a>
+                    <a href="contact.html" class="px-6 py-3 text-white bg-gradient-to-r from-secondary-600 to-secondary-500 rounded-xl font-bold">
+                        <i class="fas fa-envelope ml-2"></i>
+                        تواصل معنا
+                    </a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Page Header -->
+    <section class="relative overflow-hidden py-20 lg:py-32">
+        <div class="absolute inset-0 bg-gradient-to-br from-green-600 via-green-500 to-teal-500 animate-gradient"></div>
+        <div class="absolute inset-0 opacity-10">
+            <div class="absolute top-10 right-10 w-72 h-72 bg-white rounded-full blur-3xl animate-float"></div>
+            <div class="absolute bottom-10 left-10 w-96 h-96 bg-white rounded-full blur-3xl animate-float" style="animation-delay: 2s;"></div>
+        </div>
+
+        <div class="relative container mx-auto px-4 sm:px-6 lg:px-8 text-center text-white">
+            <div class="inline-flex items-center gap-2 px-4 py-2 bg-white/20 backdrop-blur-sm rounded-full border border-white/30 mb-6">
+                <i class="fas fa-dumbbell"></i>
+                <span class="text-sm font-bold">دليل التمارين الصحية</span>
+            </div>
+            <h1 class="text-4xl lg:text-6xl font-black mb-6 animate-slide-up">
+                🧘‍♂️ تمارين بسيطة أثناء المذاكرة
+            </h1>
+            <p class="text-xl lg:text-2xl text-white/90 max-w-3xl mx-auto animate-slide-up" style="animation-delay: 0.2s;">
+                حرك جسمك كل 30 دقيقة لتحافظ على نشاطك وتركيزك
+            </p>
+        </div>
+    </section>
+
+    <!-- Introduction -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <div class="inline-flex items-center gap-2 px-4 py-2 bg-green-100 text-green-700 rounded-full font-bold mb-4">
+                    <i class="fas fa-book-open text-xl"></i>
+                    <span>معلومات مهمة</span>
+                </div>
+                <h2 class="text-4xl lg:text-5xl font-black text-gray-900 mb-6">
+                    📖 لماذا التمارين مهمة للطالب؟
+                </h2>
+                <p class="text-xl text-gray-600 max-w-4xl mx-auto leading-relaxed mb-12">
+                    الجلوس الطويل هو عدو الطالب الأول! عندما تجلس لساعات أمام الكتب، يحدث التالي:
+                </p>
+            </div>
+
+            <!-- Problems Grid -->
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6 mb-12">
+                <div class="group bg-gradient-to-br from-red-50 to-pink-50 p-6 rounded-3xl border-2 border-red-200 text-center card-hover">
+                    <div class="text-5xl mb-4 transform group-hover:scale-110 transition-transform">🔴</div>
+                    <p class="text-gray-800 font-bold">تقل الدورة الدموية للدماغ</p>
+                </div>
+
+                <div class="group bg-gradient-to-br from-red-50 to-pink-50 p-6 rounded-3xl border-2 border-red-200 text-center card-hover">
+                    <div class="text-5xl mb-4 transform group-hover:scale-110 transition-transform">🔴</div>
+                    <p class="text-gray-800 font-bold">تتصلب العضلات والمفاصل</p>
+                </div>
+
+                <div class="group bg-gradient-to-br from-red-50 to-pink-50 p-6 rounded-3xl border-2 border-red-200 text-center card-hover">
+                    <div class="text-5xl mb-4 transform group-hover:scale-110 transition-transform">🔴</div>
+                    <p class="text-gray-800 font-bold">يزداد التوتر والقلق</p>
+                </div>
+
+                <div class="group bg-gradient-to-br from-red-50 to-pink-50 p-6 rounded-3xl border-2 border-red-200 text-center card-hover">
+                    <div class="text-5xl mb-4 transform group-hover:scale-110 transition-transform">🔴</div>
+                    <p class="text-gray-800 font-bold">تضعف العين من التركيز المستمر</p>
+                </div>
+            </div>
+
+            <!-- Solution -->
+            <div class="text-center mb-12">
+                <h3 class="text-3xl font-black text-gray-900 mb-8">
+                    الحل؟ تمارين بسيطة كل 30-45 دقيقة!
+                </h3>
+            </div>
+
+            <!-- Benefits Grid -->
+            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-6">
+                <div class="group bg-gradient-to-br from-green-50 to-emerald-50 p-6 rounded-3xl border-2 border-green-200 text-center card-hover">
+                    <div class="text-5xl mb-4 transform group-hover:scale-110 transition-transform">✅</div>
+                    <p class="text-gray-800 font-bold text-sm">زيادة تدفق الأكسجين للدماغ بنسبة 30%</p>
+                </div>
+
+                <div class="group bg-gradient-to-br from-green-50 to-emerald-50 p-6 rounded-3xl border-2 border-green-200 text-center card-hover">
+                    <div class="text-5xl mb-4 transform group-hover:scale-110 transition-transform">✅</div>
+                    <p class="text-gray-800 font-bold text-sm">تحسين التركيز والذاكرة</p>
+                </div>
+
+                <div class="group bg-gradient-to-br from-green-50 to-emerald-50 p-6 rounded-3xl border-2 border-green-200 text-center card-hover">
+                    <div class="text-5xl mb-4 transform group-hover:scale-110 transition-transform">✅</div>
+                    <p class="text-gray-800 font-bold text-sm">تقليل التوتر والقلق</p>
+                </div>
+
+                <div class="group bg-gradient-to-br from-green-50 to-emerald-50 p-6 rounded-3xl border-2 border-green-200 text-center card-hover">
+                    <div class="text-5xl mb-4 transform group-hover:scale-110 transition-transform">✅</div>
+                    <p class="text-gray-800 font-bold text-sm">الوقاية من آلام الظهر والرقبة</p>
+                </div>
+
+                <div class="group bg-gradient-to-br from-green-50 to-emerald-50 p-6 rounded-3xl border-2 border-green-200 text-center card-hover">
+                    <div class="text-5xl mb-4 transform group-hover:scale-110 transition-transform">✅</div>
+                    <p class="text-gray-800 font-bold text-sm">تجديد الطاقة والنشاط</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Exercises Categories -->
+    <section class="py-20 bg-gray-50">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <!-- Section Title -->
+            <div class="text-center mb-16">
+                <h2 class="text-4xl lg:text-5xl font-black text-gray-900 mb-4">
+                    🏃 برنامج التمارين الكامل
+                </h2>
+                <p class="text-xl text-gray-600">تمارين سريعة وفعالة لكل جزء من جسمك</p>
+            </div>
+
+            <!-- Head & Neck Exercises -->
+            <div class="mb-20">
+                <div class="flex items-center gap-4 mb-8">
+                    <div class="w-16 h-16 bg-gradient-to-br from-yellow-400 to-orange-500 rounded-2xl flex items-center justify-center text-3xl shadow-lg">
+                        🧠
+                    </div>
+                    <h3 class="text-3xl font-black text-gray-900">تمارين الرأس والرقبة</h3>
+                </div>
+
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Exercise 1 -->
+                    <div class="group bg-white rounded-3xl shadow-lg hover:shadow-2xl overflow-hidden card-hover">
+                        <div class="relative h-56 overflow-hidden">
+                            <img src="images/Laf.webp" alt="تمرين الرقبة" class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-500">
+                            <div class="absolute top-4 right-4 bg-green-500 text-white px-4 py-2 rounded-full text-sm font-bold shadow-lg">
+                                <i class="fas fa-clock ml-1"></i>
+                                دقيقة واحدة
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <h4 class="text-2xl font-black text-gray-900 mb-3">دوران الرقبة البطيء</h4>
+                            <div class="flex items-center gap-3 mb-4">
+                                <span class="px-4 py-2 bg-blue-100 text-blue-700 rounded-full text-sm font-bold">
+                                    🎯 منع الصداع
+                                </span>
+                            </div>
+                            <button onclick="showExercise('ex1')" class="w-full px-6 py-3 bg-gradient-to-r from-primary-600 to-primary-500 text-white rounded-xl font-bold hover:shadow-lg transform hover:-translate-y-1 transition-all duration-300">
+                                <i class="fas fa-info-circle ml-2"></i>
+                                عرض التفاصيل
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Exercise 2 -->
+                    <div class="group bg-white rounded-3xl shadow-lg hover:shadow-2xl overflow-hidden card-hover">
+                        <div class="relative h-56 overflow-hidden">
+                            <img src="images/dawaran.webp" alt="تمديد الرقبة" class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-500">
+                            <div class="absolute top-4 right-4 bg-green-500 text-white px-4 py-2 rounded-full text-sm font-bold shadow-lg">
+                                <i class="fas fa-clock ml-1"></i>
+                                دقيقة واحدة
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <h4 class="text-2xl font-black text-gray-900 mb-3">تمديد الرقبة الجانبي</h4>
+                            <div class="flex items-center gap-3 mb-4">
+                                <span class="px-4 py-2 bg-purple-100 text-purple-700 rounded-full text-sm font-bold">
+                                    🎯 تخفيف التوتر
+                                </span>
+                            </div>
+                            <button onclick="showExercise('ex2')" class="w-full px-6 py-3 bg-gradient-to-r from-primary-600 to-primary-500 text-white rounded-xl font-bold hover:shadow-lg transform hover:-translate-y-1 transition-all duration-300">
+                                <i class="fas fa-info-circle ml-2"></i>
+                                عرض التفاصيل
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Exercise 3 -->
+                    <div class="group bg-white rounded-3xl shadow-lg hover:shadow-2xl overflow-hidden card-hover">
+                        <div class="relative h-56 overflow-hidden">
+                            <img src="images/eye.webp" alt="تمرين العين" class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-500">
+                            <div class="absolute top-4 right-4 bg-green-500 text-white px-4 py-2 rounded-full text-sm font-bold shadow-lg">
+                                <i class="fas fa-clock ml-1"></i>
+                                20 ثانية
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <h4 class="text-2xl font-black text-gray-900 mb-3">تمرين العين (20-20-20)</h4>
+                            <div class="flex items-center gap-3 mb-4">
+                                <span class="px-4 py-2 bg-green-100 text-green-700 rounded-full text-sm font-bold">
+                                    🎯 منع إجهاد العين
+                                </span>
+                            </div>
+                            <button onclick="showExercise('ex3')" class="w-full px-6 py-3 bg-gradient-to-r from-primary-600 to-primary-500 text-white rounded-xl font-bold hover:shadow-lg transform hover:-translate-y-1 transition-all duration-300">
+                                <i class="fas fa-info-circle ml-2"></i>
+                                عرض التفاصيل
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Hands Exercises -->
+            <div class="mb-20">
+                <div class="flex items-center gap-4 mb-8">
+                    <div class="w-16 h-16 bg-gradient-to-br from-pink-400 to-purple-500 rounded-2xl flex items-center justify-center text-3xl shadow-lg">
+                        ✋
+                    </div>
+                    <h3 class="text-3xl font-black text-gray-900">تمارين اليدين والأصابع</h3>
+                </div>
+
+                <div class="grid md:grid-cols-2 gap-8">
+                    <!-- Exercise 4 -->
+                    <div class="group bg-white rounded-3xl shadow-lg hover:shadow-2xl overflow-hidden card-hover">
+                        <div class="relative h-56 overflow-hidden">
+                            <img src="images/finger.webp" alt="تمرين الأصابع" class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-500">
+                            <div class="absolute top-4 right-4 bg-green-500 text-white px-4 py-2 rounded-full text-sm font-bold shadow-lg">
+                                <i class="fas fa-clock ml-1"></i>
+                                دقيقتان
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <h4 class="text-2xl font-black text-gray-900 mb-3">تمديد الأصابع</h4>
+                            <div class="flex items-center gap-3 mb-4">
+                                <span class="px-4 py-2 bg-blue-100 text-blue-700 rounded-full text-sm font-bold">
+                                    🎯 منع التعب من الكتابة
+                                </span>
+                            </div>
+                            <button onclick="showExercise('ex4')" class="w-full px-6 py-3 bg-gradient-to-r from-primary-600 to-primary-500 text-white rounded-xl font-bold hover:shadow-lg transform hover:-translate-y-1 transition-all duration-300">
+                                <i class="fas fa-info-circle ml-2"></i>
+                                عرض التفاصيل
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Exercise 5 -->
+                    <div class="group bg-white rounded-3xl shadow-lg hover:shadow-2xl overflow-hidden card-hover">
+                        <div class="relative h-56 overflow-hidden">
+                            <img src="images/arm.webp" alt="شد الذراعين" class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-500">
+                            <div class="absolute top-4 right-4 bg-green-500 text-white px-4 py-2 rounded-full text-sm font-bold shadow-lg">
+                                <i class="fas fa-clock ml-1"></i>
+                                دقيقة واحدة
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <h4 class="text-2xl font-black text-gray-900 mb-3">شد الذراعين</h4>
+                            <div class="flex items-center gap-3 mb-4">
+                                <span class="px-4 py-2 bg-green-100 text-green-700 rounded-full text-sm font-bold">
+                                    🎯 تحسين الدورة الدموية
+                                </span>
+                            </div>
+                            <button onclick="showExercise('ex5')" class="w-full px-6 py-3 bg-gradient-to-r from-primary-600 to-primary-500 text-white rounded-xl font-bold hover:shadow-lg transform hover:-translate-y-1 transition-all duration-300">
+                                <i class="fas fa-info-circle ml-2"></i>
+                                عرض التفاصيل
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sitting Position -->
+            <div class="mb-20">
+                <div class="flex items-center gap-4 mb-8">
+                    <div class="w-16 h-16 bg-gradient-to-br from-green-400 to-teal-500 rounded-2xl flex items-center justify-center text-3xl shadow-lg">
+                        🪑
+                    </div>
+                    <h3 class="text-3xl font-black text-gray-900">تمارين الجلوس الصحيح</h3>
+                </div>
+
+                <div class="grid md:grid-cols-2 gap-8">
+                    <!-- Exercise 6 -->
+                    <div class="group bg-white rounded-3xl shadow-lg hover:shadow-2xl overflow-hidden card-hover">
+                        <div class="relative h-56 overflow-hidden">
+                            <img src="images/sitting.webp" alt="الجلوس الصحيح" class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-500">
+                            <div class="absolute top-4 right-4 bg-green-500 text-white px-4 py-2 rounded-full text-sm font-bold shadow-lg">
+                                <i class="fas fa-clock ml-1"></i>
+                                طوال المذاكرة
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <h4 class="text-2xl font-black text-gray-900 mb-3">تصحيح وضعية الجلوس</h4>
+                            <div class="flex items-center gap-3 mb-4">
+                                <span class="px-4 py-2 bg-purple-100 text-purple-700 rounded-full text-sm font-bold">
+                                    🎯 منع آلام الظهر
+                                </span>
+                            </div>
+                            <button onclick="showExercise('ex6')" class="w-full px-6 py-3 bg-gradient-to-r from-primary-600 to-primary-500 text-white rounded-xl font-bold hover:shadow-lg transform hover:-translate-y-1 transition-all duration-300">
+                                <i class="fas fa-info-circle ml-2"></i>
+                                عرض التفاصيل
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Exercise 7 -->
+                    <div class="group bg-white rounded-3xl shadow-lg hover:shadow-2xl overflow-hidden card-hover">
+                        <div class="relative h-56 overflow-hidden">
+                            <img src="images/stretch.webp" alt="تمدد الظهر" class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-500">
+                            <div class="absolute top-4 right-4 bg-green-500 text-white px-4 py-2 rounded-full text-sm font-bold shadow-lg">
+                                <i class="fas fa-clock ml-1"></i>
+                                دقيقتان
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <h4 class="text-2xl font-black text-gray-900 mb-3">تمدد الظهر (جالساً)</h4>
+                            <div class="flex items-center gap-3 mb-4">
+                                <span class="px-4 py-2 bg-blue-100 text-blue-700 rounded-full text-sm font-bold">
+                                    🎯 تخفيف الضغط على العمود الفقري
+                                </span>
+                            </div>
+                            <button onclick="showExercise('ex7')" class="w-full px-6 py-3 bg-gradient-to-r from-primary-600 to-primary-500 text-white rounded-xl font-bold hover:shadow-lg transform hover:-translate-y-1 transition-all duration-300">
+                                <i class="fas fa-info-circle ml-2"></i>
+                                عرض التفاصيل
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Standing & Movement -->
+            <div class="mb-20">
+                <div class="flex items-center gap-4 mb-8">
+                    <div class="w-16 h-16 bg-gradient-to-br from-orange-400 to-red-500 rounded-2xl flex items-center justify-center text-3xl shadow-lg">
+                        🏃
+                    </div>
+                    <h3 class="text-3xl font-black text-gray-900">تمارين الوقوف والحركة</h3>
+                </div>
+
+                <div class="grid md:grid-cols-3 gap-8">
+                    <!-- Exercise 8 -->
+                    <div class="group bg-white rounded-3xl shadow-lg hover:shadow-2xl overflow-hidden card-hover">
+                        <div class="relative h-48 overflow-hidden">
+                            <img src="images/walking.webp" alt="المشي" class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-500">
+                            <div class="absolute top-4 right-4 bg-green-500 text-white px-3 py-1 rounded-full text-xs font-bold">
+                                5 دقائق
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <h4 class="text-xl font-black text-gray-900 mb-3">الوقوف والمشي</h4>
+                            <span class="inline-block px-3 py-1 bg-blue-100 text-blue-700 rounded-full text-xs font-bold mb-3">
+                                تنشيط الدورة الدموية
+                            </span>
+                            <button onclick="showExercise('ex8')" class="w-full px-4 py-2 bg-primary-600 text-white rounded-xl font-bold text-sm hover:bg-primary-700 transition-colors">
+                                عرض التفاصيل
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Exercise 9 -->
+                    <div class="group bg-white rounded-3xl shadow-lg hover:shadow-2xl overflow-hidden card-hover">
+                        <div class="relative h-48 overflow-hidden">
+                            <img src="images/squatting.webp" alt="القرفصاء" class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-500">
+                            <div class="absolute top-4 right-4 bg-green-500 text-white px-3 py-1 rounded-full text-xs font-bold">
+                                دقيقة واحدة
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <h4 class="text-xl font-black text-gray-900 mb-3">القرفصاء البسيط</h4>
+                            <span class="inline-block px-3 py-1 bg-green-100 text-green-700 rounded-full text-xs font-bold mb-3">
+                                تقوية الساقين
+                            </span>
+                            <button onclick="showExercise('ex9')" class="w-full px-4 py-2 bg-primary-600 text-white rounded-xl font-bold text-sm hover:bg-primary-700 transition-colors">
+                                عرض التفاصيل
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Exercise 10 -->
+                    <div class="group bg-white rounded-3xl shadow-lg hover:shadow-2xl overflow-hidden card-hover">
+                        <div class="relative h-48 overflow-hidden">
+                            <img src="images/knee lift.webp" alt="رفع الركبة" class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-500">
+                            <div class="absolute top-4 right-4 bg-green-500 text-white px-3 py-1 rounded-full text-xs font-bold">
+                                دقيقة واحدة
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <h4 class="text-xl font-black text-gray-900 mb-3">رفع الركبة</h4>
+                            <span class="inline-block px-3 py-1 bg-orange-100 text-orange-700 rounded-full text-xs font-bold mb-3">
+                                تنشيط الدورة
+                            </span>
+                            <button onclick="showExercise('ex10')" class="w-full px-4 py-2 bg-primary-600 text-white rounded-xl font-bold text-sm hover:bg-primary-700 transition-colors">
+                                عرض التفاصيل
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Breathing -->
+            <div class="mb-20">
+                <div class="flex items-center gap-4 mb-8">
+                    <div class="w-16 h-16 bg-gradient-to-br from-blue-400 to-cyan-500 rounded-2xl flex items-center justify-center text-3xl shadow-lg">
+                        🌬️
+                    </div>
+                    <h3 class="text-3xl font-black text-gray-900">تمارين التنفس</h3>
+                </div>
+
+                <div class="grid md:grid-cols-2 gap-8">
+                    <!-- Exercise 11 -->
+                    <div class="group bg-white rounded-3xl shadow-lg hover:shadow-2xl overflow-hidden card-hover">
+                        <div class="relative h-56 overflow-hidden">
+                            <img src="images/deep breathing.webp" alt="التنفس العميق" class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-500">
+                            <div class="absolute top-4 right-4 bg-green-500 text-white px-4 py-2 rounded-full text-sm font-bold shadow-lg">
+                                <i class="fas fa-clock ml-1"></i>
+                                3 دقائق
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <h4 class="text-2xl font-black text-gray-900 mb-3">التنفس العميق (4-7-8)</h4>
+                            <div class="flex items-center gap-3 mb-4">
+                                <span class="px-4 py-2 bg-purple-100 text-purple-700 rounded-full text-sm font-bold">
+                                    🎯 تقليل التوتر والقلق
+                                </span>
+                            </div>
+                            <button onclick="showExercise('ex11')" class="w-full px-6 py-3 bg-gradient-to-r from-primary-600 to-primary-500 text-white rounded-xl font-bold hover:shadow-lg transform hover:-translate-y-1 transition-all duration-300">
+                                <i class="fas fa-info-circle ml-2"></i>
+                                عرض التفاصيل
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Exercise 12 -->
+                    <div class="group bg-white rounded-3xl shadow-lg hover:shadow-2xl overflow-hidden card-hover">
+                        <div class="relative h-56 overflow-hidden">
+                            <img src="images/abdominal breathing.webp" alt="التنفس من البطن" class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-500">
+                            <div class="absolute top-4 right-4 bg-green-500 text-white px-4 py-2 rounded-full text-sm font-bold shadow-lg">
+                                <i class="fas fa-clock ml-1"></i>
+                                5 دقائق
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <h4 class="text-2xl font-black text-gray-900 mb-3">التنفس من البطن</h4>
+                            <div class="flex items-center gap-3 mb-4">
+                                <span class="px-4 py-2 bg-blue-100 text-blue-700 rounded-full text-sm font-bold">
+                                    🎯 زيادة الأكسجين للدماغ
+                                </span>
+                            </div>
+                            <button onclick="showExercise('ex12')" class="w-full px-6 py-3 bg-gradient-to-r from-primary-600 to-primary-500 text-white rounded-xl font-bold hover:shadow-lg transform hover:-translate-y-1 transition-all duration-300">
+                                <i class="fas fa-info-circle ml-2"></i>
+                                عرض التفاصيل
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Full Body -->
+            <div>
+                <div class="flex items-center gap-4 mb-8">
+                    <div class="w-16 h-16 bg-gradient-to-br from-amber-400 to-yellow-500 rounded-2xl flex items-center justify-center text-3xl shadow-lg">
+                        💪
+                    </div>
+                    <h3 class="text-3xl font-black text-gray-900">تمارين الجسم الكامل</h3>
+                </div>
+
+                <div class="grid md:grid-cols-3 gap-8">
+                    <!-- Exercise 13 -->
+                    <div class="group bg-white rounded-3xl shadow-lg hover:shadow-2xl overflow-hidden card-hover">
+                        <div class="relative h-48 overflow-hidden">
+                            <img src="images/Body extension.webp" alt="تمديد كامل" class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-500">
+                            <div class="absolute top-4 right-4 bg-green-500 text-white px-3 py-1 rounded-full text-xs font-bold">
+                                دقيقتان
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <h4 class="text-xl font-black text-gray-900 mb-3">تمديد الجسم بالكامل</h4>
+                            <span class="inline-block px-3 py-1 bg-green-100 text-green-700 rounded-full text-xs font-bold mb-3">
+                                تنشيط كل العضلات
+                            </span>
+                            <button onclick="showExercise('ex13')" class="w-full px-4 py-2 bg-primary-600 text-white rounded-xl font-bold text-sm hover:bg-primary-700 transition-colors">
+                                عرض التفاصيل
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Exercise 14 -->
+                    <div class="group bg-white rounded-3xl shadow-lg hover:shadow-2xl overflow-hidden card-hover">
+                        <div class="relative h-48 overflow-hidden">
+                            <img src="images/Trunk twisting.webp" alt="الالتواء" class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-500">
+                            <div class="absolute top-4 right-4 bg-green-500 text-white px-3 py-1 rounded-full text-xs font-bold">
+                                دقيقة واحدة
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <h4 class="text-xl font-black text-gray-900 mb-3">الالتواء الجذعي</h4>
+                            <span class="inline-block px-3 py-1 bg-purple-100 text-purple-700 rounded-full text-xs font-bold mb-3">
+                                تحريك العمود الفقري
+                            </span>
+                            <button onclick="showExercise('ex14')" class="w-full px-4 py-2 bg-primary-600 text-white rounded-xl font-bold text-sm hover:bg-primary-700 transition-colors">
+                                عرض التفاصيل
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Exercise 15 -->
+                    <div class="group bg-white rounded-3xl shadow-lg hover:shadow-2xl overflow-hidden card-hover">
+                        <div class="relative h-48 overflow-hidden">
+                            <img src="images/Relaxation.webp" alt="الاسترخاء" class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-500">
+                            <div class="absolute top-4 right-4 bg-green-500 text-white px-3 py-1 rounded-full text-xs font-bold">
+                                5 دقائق
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <h4 class="text-xl font-black text-gray-900 mb-3">الاسترخاء الكامل</h4>
+                            <span class="inline-block px-3 py-1 bg-blue-100 text-blue-700 rounded-full text-xs font-bold mb-3">
+                                الاسترخاء والراحة
+                            </span>
+                            <button onclick="showExercise('ex15')" class="w-full px-4 py-2 bg-primary-600 text-white rounded-xl font-bold text-sm hover:bg-primary-700 transition-colors">
+                                عرض التفاصيل
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Daily Schedule -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <div class="inline-flex items-center gap-2 px-4 py-2 bg-green-100 text-green-700 rounded-full font-bold mb-4">
+                    <i class="fas fa-calendar-alt text-xl"></i>
+                    <span>جدول مقترح</span>
+                </div>
+                <h2 class="text-4xl lg:text-5xl font-black text-gray-900">
+                    📅 جدول تمارين يومي مقترح
+                </h2>
+            </div>
+
+            <div class="max-w-5xl mx-auto bg-gradient-to-br from-green-50 to-teal-50 p-8 lg:p-12 rounded-3xl shadow-2xl border-2 border-green-200">
+                <h3 class="text-2xl font-black text-gray-900 mb-8 text-center">
+                    أثناء المذاكرة (كل 30-45 دقيقة):
+                </h3>
+                
+                <div class="overflow-x-auto">
+                    <table class="w-full">
+                        <thead>
+                            <tr class="bg-gradient-to-r from-green-600 to-teal-600 text-white">
+                                <th class="px-6 py-4 text-right font-black text-lg rounded-tr-2xl">الوقت</th>
+                                <th class="px-6 py-4 text-right font-black text-lg">التمرين</th>
+                                <th class="px-6 py-4 text-right font-black text-lg rounded-tl-2xl">المدة</th>
+                            </tr>
+                        </thead>
+                        <tbody class="bg-white">
+                            <tr class="border-b border-gray-200 hover:bg-green-50 transition-colors">
+                                <td class="px-6 py-4 font-bold text-gray-900">بعد 30 دقيقة</td>
+                                <td class="px-6 py-4 text-gray-700">دوران الرقبة + تمديد الأصابع</td>
+                                <td class="px-6 py-4 font-bold text-primary-600">2 دقيقة</td>
+                            </tr>
+                            <tr class="border-b border-gray-200 hover:bg-green-50 transition-colors">
+                                <td class="px-6 py-4 font-bold text-gray-900">بعد ساعة</td>
+                                <td class="px-6 py-4 text-gray-700">قاعدة 20-20-20 للعين + وقوف ومشي</td>
+                                <td class="px-6 py-4 font-bold text-primary-600">5 دقائق</td>
+                            </tr>
+                            <tr class="border-b border-gray-200 hover:bg-green-50 transition-colors">
+                                <td class="px-6 py-4 font-bold text-gray-900">بعد ساعة ونصف</td>
+                                <td class="px-6 py-4 text-gray-700">قرفصاء + تنفس عميق</td>
+                                <td class="px-6 py-4 font-bold text-primary-600">3 دقائق</td>
+                            </tr>
+                            <tr class="hover:bg-green-50 transition-colors">
+                                <td class="px-6 py-4 font-bold text-gray-900 rounded-br-2xl">بعد ساعتين</td>
+                                <td class="px-6 py-4 text-gray-700">
+                                    <strong class="text-red-600">استراحة طويلة:</strong> كل التمارين
+                                </td>
+                                <td class="px-6 py-4 font-bold text-primary-600 rounded-bl-2xl">10 دقائق</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Warnings -->
+    <section class="py-20 bg-gradient-to-br from-red-50 to-orange-50">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <div class="inline-flex items-center gap-2 px-4 py-2 bg-red-100 text-red-700 rounded-full font-bold mb-4">
+                    <i class="fas fa-exclamation-triangle text-xl"></i>
+                    <span>تحذيرات مهمة</span>
+                </div>
+                <h2 class="text-4xl lg:text-5xl font-black text-gray-900">
+                    ⚠️ تحذيرات وإرشادات
+                </h2>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-8 max-w-5xl mx-auto">
+                <!-- Stop Warnings -->
+                <div class="bg-white p-8 lg:p-12 rounded-3xl shadow-2xl border-2 border-red-200">
+                    <div class="flex items-center gap-3 mb-6">
+                        <div class="w-14 h-14 bg-red-500 text-white rounded-2xl flex items-center justify-center text-2xl">
+                            ❌
+                        </div>
+                        <h3 class="text-2xl font-black text-gray-900">توقف فوراً إذا شعرت بـ:</h3>
+                    </div>
+                    <ul class="space-y-3">
+                        <li class="flex items-center gap-3 p-3 bg-red-50 rounded-xl">
+                            <span class="text-2xl">❌</span>
+                            <span class="text-gray-800 font-bold">ألم حاد أو شديد</span>
+                        </li>
+                        <li class="flex items-center gap-3 p-3 bg-red-50 rounded-xl">
+                            <span class="text-2xl">❌</span>
+                            <span class="text-gray-800 font-bold">دوخة أو دوار</span>
+                        </li>
+                        <li class="flex items-center gap-3 p-3 bg-red-50 rounded-xl">
+                            <span class="text-2xl">❌</span>
+                            <span class="text-gray-800 font-bold">ضيق في التنفس غير طبيعي</span>
+                        </li>
+                        <li class="flex items-center gap-3 p-3 bg-red-50 rounded-xl">
+                            <span class="text-2xl">❌</span>
+                            <span class="text-gray-800 font-bold">غثيان</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Tips -->
+                <div class="bg-white p-8 lg:p-12 rounded-3xl shadow-2xl border-2 border-green-200">
+                    <div class="flex items-center gap-3 mb-6">
+                        <div class="w-14 h-14 bg-green-500 text-white rounded-2xl flex items-center justify-center text-2xl">
+                            ✅
+                        </div>
+                        <h3 class="text-2xl font-black text-gray-900">نصائح عامة:</h3>
+                    </div>
+                    <ul class="space-y-3">
+                        <li class="flex items-center gap-3 p-3 bg-green-50 rounded-xl">
+                            <span class="text-2xl">✅</span>
+                            <span class="text-gray-800 font-bold">ابدأ ببطء وزد تدريجياً</span>
+                        </li>
+                        <li class="flex items-center gap-3 p-3 bg-green-50 rounded-xl">
+                            <span class="text-2xl">✅</span>
+                            <span class="text-gray-800 font-bold">تنفس بانتظام</span>
+                        </li>
+                        <li class="flex items-center gap-3 p-3 bg-green-50 rounded-xl">
+                            <span class="text-2xl">✅</span>
+                            <span class="text-gray-800 font-bold">ارتدِ ملابس مريحة</span>
+                        </li>
+                        <li class="flex items-center gap-3 p-3 bg-green-50 rounded-xl">
+                            <span class="text-2xl">✅</span>
+                            <span class="text-gray-800 font-bold">اشرب ماء قبل وبعد التمارين</span>
+                        </li>
+                        <li class="flex items-center gap-3 p-3 bg-green-50 rounded-xl">
+                            <span class="text-2xl">✅</span>
+                            <span class="text-gray-800 font-bold">لا تتمرن مباشرة بعد الأكل</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white pt-20 pb-10">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-3 gap-12 mb-12">
+                <div>
+                    <div class="flex items-center gap-3 mb-6">
+                        <div class="w-28 h-28  from-primary-500 to-secondary-500 rounded-2xl flex items-center justify-center text-2xl">
+                            <img src="images/logo.webp" alt="شعار الموقع" class="w-24 h-24 object-contain">
+                        </div>
+                        <h3 class="text-2xl font-black">دليل الحياة الصحية</h3>
+                    </div>
+                    <p class="text-gray-400 leading-relaxed">
+                        موقع تعليمي يهدف إلى مساعدة طلاب المرحلة الإعدادية على تحقيق التوازن بين النجاح الدراسي والصحة الجيدة.
+                    </p>
+                </div>
+
+                <div>
+                    <h3 class="text-xl font-black mb-6">روابط سريعة</h3>
+                    <ul class="space-y-3">
+                        <li><a href="index.html" class="text-gray-400 hover:text-primary-400 transition-colors flex items-center gap-2">
+                            <i class="fas fa-chevron-left text-xs"></i>
+                            <span>الرئيسية</span>
+                        </a></li>
+                        <li><a href="meals.html" class="text-gray-400 hover:text-primary-400 transition-colors flex items-center gap-2">
+                            <i class="fas fa-chevron-left text-xs"></i>
+                            <span>الوجبات الصحية</span>
+                        </a></li>
+                        <li><a href="exercises.html" class="text-gray-400 hover:text-primary-400 transition-colors flex items-center gap-2">
+                            <i class="fas fa-chevron-left text-xs"></i>
+                            <span>التمارين</span>
+                        </a></li>
+                        <li><a href="tips.html" class="text-gray-400 hover:text-primary-400 transition-colors flex items-center gap-2">
+                            <i class="fas fa-chevron-left text-xs"></i>
+                            <span>النصائح</span>
+                        </a></li>
+                        <li><a href="contact.html" class="text-gray-400 hover:text-primary-400 transition-colors flex items-center gap-2">
+                            <i class="fas fa-chevron-left text-xs"></i>
+                            <span>تواصل معنا</span>
+                        </a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="text-xl font-black mb-6">رؤيتنا</h3>
+                    <p class="text-gray-400 leading-relaxed mb-6">
+                        بناء جيل من الطلاب الأصحاء المتفوقين الذين يدركون أهمية الصحة في رحلتهم التعليمية.
+                    </p>
+                    <div class="flex gap-3">
+                        <a href="https://www.facebook.com/abdullah.soliman.329839" class="w-12 h-12 bg-gray-800 hover:bg-blue-600 rounded-xl flex items-center justify-center transition-colors" target="_blank">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="https://x.com/Lawyer_RIP" class="w-12 h-12 bg-gray-800 hover:bg-sky-400 rounded-xl flex items-center justify-center transition-colors" target="_blank">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="https://www.instagram.com/as__.__1?igsh=ODd0aGpmYXU5bWtz&utm_source=qr" class="w-12 h-12 bg-gray-800 hover:bg-purple-600 rounded-xl flex items-center justify-center transition-colors" target="_blank">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="border-t border-gray-800 pt-8 text-center">
+                <p class="text-gray-400 mb-2">
+                    © 2026 جميع الحقوق محفوظة لـ: <strong class="text-white">عبدالله سليمان</strong>
+                </p>
+                <p class="text-sm text-gray-500 mb-3">
+                    مشروع تعليمي مقدم لمسابقة مواقع الويب - المرحلة الإعدادية
+                </p>
+                <p class="text-lg font-bold text-primary-400">
+                    💪 "النجاح يبدأ بجسم صحي وعقل سليم"
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal for Exercise Details -->
+    <div id="exerciseModal" class="hidden fixed inset-0 bg-black bg-opacity-50 z-50 flex items-center justify-center p-4">
+        <div class="bg-white rounded-3xl shadow-2xl max-w-2xl w-full max-h-[90vh] overflow-y-auto">
+            <div class="sticky top-0 bg-gradient-to-r from-primary-600 to-primary-500 text-white p-6 rounded-t-3xl flex items-center justify-between">
+                <h3 id="modalTitle" class="text-2xl font-black"></h3>
+                <button onclick="closeModal()" class="w-10 h-10 bg-white/20 hover:bg-white/30 rounded-xl flex items-center justify-center transition-colors">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div id="modalContent" class="p-8"></div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script>
+        // Mobile Menu
+        document.getElementById('mobile-menu-btn').addEventListener('click', function() {
+            document.getElementById('mobile-menu').classList.toggle('hidden');
+        });
+
+        // Exercise Details Data
+        const exercises = {
+            'ex1': {
+                title: 'دوران الرقبة البطيء',
+                steps: [
+                    'اجلس بشكل مريح على الكرسي',
+                    'أدر رأسك ببطء إلى اليمين (3 ثوانٍ)',
+                    'ابقَ في هذا الوضع 3 ثوانٍ',
+                    'أدر رأسك إلى اليسار وكرر',
+                    'كرر 5 مرات لكل جانب'
+                ],
+                warning: '⚠️ لا تدر رأسك بسرعة - توقف إذا شعرت بألم'
+            },
+            'ex2': {
+                title: 'تمديد الرقبة الجانبي',
+                steps: [
+                    'ضع يدك اليمنى على رأسك من الأعلى',
+                    'اسحب رأسك برفق نحو الكتف الأيمن',
+                    'ابقَ 10 ثوانٍ',
+                    'كرر مع الجانب الآخر',
+                    'كرر 3 مرات لكل جانب'
+                ]
+            },
+            'ex3': {
+                title: 'تمرين العين (قاعدة 20-20-20)',
+                steps: [
+                    'كل 20 دقيقة من المذاكرة، توقف',
+                    'انظر إلى شيء بعيد (6 أمتار)',
+                    'ركز عليه لمدة 20 ثانية',
+                    'أغمض عينيك وافتحها عدة مرات'
+                ],
+                extra: [
+                    'حرك عينيك يميناً ويساراً ببطء',
+                    'ارسم دائرة بعينيك (دون تحريك الرأس)',
+                    'انظر للأعلى والأسفل 10 مرات'
+                ]
+            },
+            'ex4': {
+                title: 'تمديد الأصابع',
+                steps: [
+                    'افرد يديك أمامك',
+                    'افتح أصابعك على أقصى اتساع (5 ثوانٍ)',
+                    'اقبض قبضة محكمة (5 ثوانٍ)',
+                    'كرر 10 مرات'
+                ],
+                extra: [
+                    'افتح وأغلق أصابعك مثل المقص',
+                    'أدر معصميك دائرياً 10 مرات',
+                    'اضغط على كرة مطاطية 15 مرة'
+                ]
+            },
+            'ex5': {
+                title: 'شد الذراعين',
+                steps: [
+                    'شبك أصابعك معاً',
+                    'مد ذراعيك أمامك (الراحتان للخارج)',
+                    'ادفع بقوة واشعر بالتمدد',
+                    'ابقَ 15 ثانية',
+                    'كرر 3 مرات'
+                ]
+            },
+            'ex6': {
+                title: 'تصحيح وضعية الجلوس',
+                correct: [
+                    '✅ الظهر: مستقيم وملاصق لظهر الكرسي',
+                    '✅ القدمان: مسطحتان على الأرض',
+                    '✅ الركبتان: بزاوية 90 درجة',
+                    '✅ المرفقان: بزاوية 90 درجة على المكتب',
+                    '✅ الشاشة/الكتاب: بمستوى العين'
+                ],
+                wrong: [
+                    '❌ الانحناء للأمام',
+                    '❌ الجلوس على طرف الكرسي',
+                    '❌ وضع قدم فوق الأخرى لفترة طويلة',
+                    '❌ الجلوس على السرير أثناء المذاكرة'
+                ]
+            },
+            'ex7': {
+                title: 'تمدد الظهر (وأنت جالس)',
+                steps: [
+                    'اجلس على طرف الكرسي',
+                    'ضع يديك خلف رأسك',
+                    'ادفع صدرك للأمام وانظر للسقف',
+                    'ابقَ 10 ثوانٍ',
+                    'كرر 5 مرات'
+                ]
+            },
+            'ex8': {
+                title: 'الوقوف والمشي',
+                steps: [
+                    'قف من مكانك كل 45 دقيقة',
+                    'امشِ في الغرفة أو البيت',
+                    'حرك ذراعيك أثناء المشي',
+                    'يمكنك المراجعة الشفهية أثناء المشي'
+                ],
+                extra: [
+                    'اصعد وانزل الدرج 3 مرات',
+                    'امشِ في الشرفة أو الحديقة',
+                    'راجع ملاحظاتك وأنت واقف'
+                ]
+            },
+            'ex9': {
+                title: 'القرفصاء البسيط',
+                steps: [
+                    'قف وقدماك بعرض الكتفين',
+                    'اثنِ ركبتيك كأنك تجلس على كرسي',
+                    'حافظ على ظهرك مستقيماً',
+                    'عد للوقوف',
+                    'كرر 10 مرات'
+                ],
+                tip: '💡 للمبتدئين: امسك بحافة المكتب للتوازن'
+            },
+            'ex10': {
+                title: 'رفع الركبة',
+                steps: [
+                    'قف بشكل مستقيم',
+                    'ارفع ركبتك اليمنى نحو صدرك',
+                    'انزلها وارفع الركبة اليسرى',
+                    'كرر بالتناوب 20 مرة'
+                ]
+            },
+            'ex11': {
+                title: 'التنفس العميق (4-7-8)',
+                steps: [
+                    'اجلس بشكل مريح',
+                    'ضع طرف لسانك خلف أسنانك العلوية',
+                    'خذ نفساً عميقاً من أنفك لمدة 4 ثوانٍ',
+                    'احبس النفس لمدة 7 ثوانٍ',
+                    'أطلق النفس من فمك لمدة 8 ثوانٍ (مع صوت "هسسس")',
+                    'كرر 4 مرات'
+                ],
+                when: [
+                    'قبل الامتحان للتهدئة',
+                    'عند الشعور بالتوتر',
+                    'قبل النوم للاسترخاء'
+                ],
+                benefits: '✅ يخفض ضربات القلب\n✅ يهدئ الجهاز العصبي\n✅ يحسن التركيز'
+            },
+            'ex12': {
+                title: 'التنفس من البطن',
+                steps: [
+                    'ضع يدك على بطنك',
+                    'خذ نفساً عميقاً من الأنف',
+                    'تأكد أن بطنك ينتفخ (وليس صدرك فقط)',
+                    'أطلق النفس ببطء من الفم',
+                    'كرر 10 مرات'
+                ]
+            },
+            'ex13': {
+                title: 'تمديد الجسم بالكامل',
+                steps: [
+                    'قف ومد ذراعيك للأعلى',
+                    'تخيل أنك تحاول لمس السقف',
+                    'اشعر بالتمدد في كل جسمك',
+                    'اثبت 15 ثانية',
+                    'انزل ذراعيك ببطء وكرر 5 مرات'
+                ]
+            },
+            'ex14': {
+                title: 'الالتواء الجذعي',
+                steps: [
+                    'قف وقدماك بعرض الكتفين',
+                    'ضع يديك على خصرك',
+                    'أدر جذعك يميناً (دون تحريك القدمين)',
+                    'عد للوسط',
+                    'أدر جذعك يساراً',
+                    'كرر 10 مرات لكل جانب'
+                ]
+            },
+            'ex15': {
+                title: 'الاسترخاء الكامل',
+                steps: [
+                    'استلقِ على ظهرك أو اجلس بشكل مريح',
+                    'أغمض عينيك',
+                    'ابدأ بشد عضلات قدميك لـ 5 ثوانٍ ثم أرخها',
+                    'انتقل تدريجياً: الساقين، البطن، الصدر، الكتفين، الذراعين، الوجه',
+                    'في النهاية، خذ 3 أنفاس عميقة'
+                ],
+                when: [
+                    'بعد يوم طويل من المذاكرة',
+                    'قبل النوم',
+                    'عند الشعور بالإرهاق الشديد'
+                ]
+            }
+        };
+
+        function showExercise(id) {
+            const exercise = exercises[id];
+            const modal = document.getElementById('exerciseModal');
+            const title = document.getElementById('modalTitle');
+            const content = document.getElementById('modalContent');
+            
+            title.textContent = exercise.title;
+            
+            let html = '<div class="space-y-6">';
+            
+            // Steps
+            if (exercise.steps) {
+                html += '<div><h4 class="text-xl font-black text-gray-900 mb-4">الطريقة:</h4><ol class="space-y-3">';
+                exercise.steps.forEach((step, i) => {
+                    html += `<li class="flex items-start gap-3 p-4 bg-green-50 rounded-xl">
+                        <span class="flex-shrink-0 w-8 h-8 bg-green-500 text-white rounded-lg flex items-center justify-center font-bold">${i+1}</span>
+                        <span class="text-gray-800 leading-relaxed">${step}</span>
+                    </li>`;
+                });
+                html += '</ol></div>';
+            }
+            
+            // Correct posture
+            if (exercise.correct) {
+                html += '<div><h4 class="text-xl font-black text-gray-900 mb-4">الوضعية الصحيحة:</h4><ul class="space-y-2">';
+                exercise.correct.forEach(item => {
+                    html += `<li class="flex items-center gap-3 p-3 bg-green-50 rounded-xl text-gray-800 font-bold">${item}</li>`;
+                });
+                html += '</ul></div>';
+            }
+            
+            // Wrong posture
+            if (exercise.wrong) {
+                html += '<div><h4 class="text-xl font-black text-red-700 mb-4">❌ أوضاع خاطئة يجب تجنبها:</h4><ul class="space-y-2">';
+                exercise.wrong.forEach(item => {
+                    html += `<li class="flex items-center gap-3 p-3 bg-red-50 rounded-xl text-gray-800 font-bold">${item}</li>`;
+                });
+                html += '</ul></div>';
+            }
+            
+            // Extra
+            if (exercise.extra) {
+                html += '<div><h4 class="text-xl font-black text-gray-900 mb-4">💡 تمارين إضافية:</h4><ul class="space-y-2">';
+                exercise.extra.forEach(item => {
+                    html += `<li class="flex items-center gap-3 p-3 bg-amber-50 rounded-xl text-gray-800">${item}</li>`;
+                });
+                html += '</ul></div>';
+            }
+            
+            // When to use
+            if (exercise.when) {
+                html += '<div><h4 class="text-xl font-black text-gray-900 mb-4">💡 متى تستخدمه؟</h4><ul class="space-y-2">';
+                exercise.when.forEach(item => {
+                    html += `<li class="flex items-center gap-3 p-3 bg-orange-50 rounded-xl text-gray-800">${item}</li>`;
+                });
+                html += '</ul></div>';
+            }
+            
+            // Benefits
+            if (exercise.benefits) {
+                html += `<div class="p-6 bg-green-50 rounded-2xl border-2 border-green-200">
+                    <h4 class="text-xl font-black text-gray-900 mb-3">الفوائد:</h4>
+                    <p class="text-gray-800 leading-relaxed whitespace-pre-line">${exercise.benefits}</p>
+                </div>`;
+            }
+            
+            // Tip
+            if (exercise.tip) {
+                html += `<div class="p-6 bg-amber-50 rounded-2xl border-2 border-amber-200">
+                    <p class="text-gray-800 font-bold">${exercise.tip}</p>
+                </div>`;
+            }
+            
+            // Warning
+            if (exercise.warning) {
+                html += `<div class="p-6 bg-red-50 rounded-2xl border-2 border-red-200">
+                    <p class="text-red-700 font-bold">${exercise.warning}</p>
+                </div>`;
+            }
+            
+            html += '</div>';
+            
+            content.innerHTML = html;
+            modal.classList.remove('hidden');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeModal() {
+            const modal = document.getElementById('exerciseModal');
+            modal.classList.add('hidden');
+            document.body.style.overflow = 'auto';
+        }
+
+        // Close modal on click outside
+        document.getElementById('exerciseModal').addEventListener('click', function(e) {
+            if (e.target === this) {
+                closeModal();
+            }
+        });
+
+        // Close modal on ESC key
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape') {
+                closeModal();
+            }
+        });
+    </script>
+    <script src="JS/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,668 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="تواصل معنا - شاركنا أفكارك واقتراحاتك لتحسين الموقع">
+    <title>تواصل معنا - دليل الحياة الصحية للطلاب</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800;900&display=swap" rel="stylesheet">
+    
+    <!-- Google fonts offline -->
+    <link href="Fonts/Myfont.ttf" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- File Offline -->
+    <link rel="stylesheet" href="CSS/Abdo.css">
+    
+    <!-- Tailwind Config -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'cairo': ['Cairo', 'sans-serif'],
+                    },
+                    colors: {
+                        primary: {
+                            50: '#e8f5e9',
+                            100: '#c8e6c9',
+                            200: '#a5d6a7',
+                            300: '#81c784',
+                            400: '#66bb6a',
+                            500: '#4caf50',
+                            600: '#43a047',
+                            700: '#388e3c',
+                            800: '#2e7d32',
+                            900: '#1b5e20',
+                        },
+                        secondary: {
+                            50: '#fff3e0',
+                            100: '#ffe0b2',
+                            200: '#ffcc80',
+                            300: '#ffb74d',
+                            400: '#ffa726',
+                            500: '#ff9800',
+                            600: '#fb8c00',
+                            700: '#f57c00',
+                            800: '#ef6c00',
+                            900: '#e65100',
+                        },
+                    },
+                    animation: {
+                        'gradient': 'gradient 8s linear infinite',
+                        'float': 'float 6s ease-in-out infinite',
+                        'pulse-slow': 'pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+                        'bounce-slow': 'bounce 2s infinite',
+                        'slide-up': 'slideUp 0.5s ease-out',
+                        'slide-down': 'slideDown 0.5s ease-out',
+                        'scale-in': 'scaleIn 0.5s ease-out',
+                    },
+                    keyframes: {
+                        gradient: {
+                            '0%, 100%': { backgroundPosition: '0% 50%' },
+                            '50%': { backgroundPosition: '100% 50%' },
+                        },
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0px)' },
+                            '50%': { transform: 'translateY(-20px)' },
+                        },
+                        slideUp: {
+                            '0%': { transform: 'translateY(100px)', opacity: '0' },
+                            '100%': { transform: 'translateY(0)', opacity: '1' },
+                        },
+                        slideDown: {
+                            '0%': { transform: 'translateY(-100px)', opacity: '0' },
+                            '100%': { transform: 'translateY(0)', opacity: '1' },
+                        },
+                        scaleIn: {
+                            '0%': { transform: 'scale(0.9)', opacity: '0' },
+                            '100%': { transform: 'scale(1)', opacity: '1' },
+                        },
+                    },
+                }
+            }
+        }
+    </script>
+    
+    <style>
+        body {
+            font-family: 'Cairo', sans-serif;
+        }
+        
+        .gradient-text {
+            background: linear-gradient(135deg, #4caf50, #2196f3);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .card-hover {
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        
+        .card-hover:hover {
+            transform: translateY(-10px) scale(1.02);
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.15);
+        }
+        
+        @keyframes gradient {
+            0%, 100% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+        }
+        
+        .animate-gradient {
+            background-size: 200% 200%;
+            animation: gradient 8s ease infinite;
+        }
+    </style>
+</head>
+<body class="bg-gradient-to-br from-gray-50 via-white to-gray-100">
+
+    <!-- Header -->
+    <header class="sticky top-0 z-50 bg-white/80 backdrop-blur-xl shadow-lg border-b border-gray-100 animate-slide-down">
+        <nav class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <!-- Logo -->
+                <div class="flex items-center gap-3 group">
+                    <div class="relative">
+                        <img src="images/logo.webp" alt="شعار الموقع" class="relative w-16 h-16 rounded-2xl shadow-lg transform group-hover:scale-110 transition-transform duration-300">
+                    </div>
+                    <div>
+                        <h1 class="text-2xl font-black gradient-text">دليل الحياة الصحية</h1>
+                        <p class="text-xs text-gray-500 font-semibold">للطلاب الأصحاء المتفوقين</p>
+                    </div>
+                </div>
+
+                <!-- Desktop Navigation -->
+                <div class="hidden lg:flex items-center gap-2">
+                    <a href="index.html" class="px-6 py-3 text-gray-700 hover:text-primary-600 rounded-xl font-bold hover:bg-primary-50 transition-all duration-300">
+                        <i class="fas fa-home ml-2"></i>
+                        الرئيسية
+                    </a>
+                    <a href="meals.html" class="px-6 py-3 text-gray-700 hover:text-primary-600 rounded-xl font-bold hover:bg-primary-50 transition-all duration-300">
+                        <i class="fas fa-utensils ml-2"></i>
+                        وجبات صحية
+                    </a>
+                    <a href="exercises.html" class="px-6 py-3 text-gray-700 hover:text-primary-600 rounded-xl font-bold hover:bg-primary-50 transition-all duration-300">
+                        <i class="fas fa-dumbbell ml-2"></i>
+                        التمارين
+                    </a>
+                    <a href="tips.html" class="px-6 py-3 text-gray-700 hover:text-primary-600 rounded-xl font-bold hover:bg-primary-50 transition-all duration-300">
+                        <i class="fas fa-lightbulb ml-2"></i>
+                        النصائح
+                    </a>
+                    <a href="contact.html" class="relative px-6 py-3 text-white bg-gradient-to-r from-secondary-600 to-secondary-500 rounded-xl font-bold shadow-lg hover:shadow-xl transform hover:-translate-y-0.5 transition-all duration-300">
+                        <i class="fas fa-envelope ml-2"></i>
+                        تواصل معنا
+                    </a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-btn" class="lg:hidden p-3 rounded-xl bg-primary-100 text-primary-700 hover:bg-primary-200 transition-colors">
+                    <i class="fas fa-bars text-xl"></i>
+                </button>
+            </div>
+
+            <!-- Mobile Navigation -->
+            <div id="mobile-menu" class="hidden lg:hidden pb-4 animate-slide-down">
+                <div class="flex flex-col gap-2">
+                    <a href="index.html" class="px-6 py-3 text-gray-700 hover:bg-primary-50 rounded-xl font-bold">
+                        <i class="fas fa-home ml-2"></i>
+                        الرئيسية
+                    </a>
+                    <a href="meals.html" class="px-6 py-3 text-gray-700 hover:bg-primary-50 rounded-xl font-bold">
+                        <i class="fas fa-utensils ml-2"></i>
+                        وجبات صحية
+                    </a>
+                    <a href="exercises.html" class="px-6 py-3 text-gray-700 hover:bg-primary-50 rounded-xl font-bold">
+                        <i class="fas fa-dumbbell ml-2"></i>
+                        التمارين
+                    </a>
+                    <a href="tips.html" class="px-6 py-3 text-gray-700 hover:bg-primary-50 rounded-xl font-bold">
+                        <i class="fas fa-lightbulb ml-2"></i>
+                        النصائح
+                    </a>
+                    <a href="contact.html" class="px-6 py-3 text-white bg-gradient-to-r from-secondary-600 to-secondary-500 rounded-xl font-bold">
+                        <i class="fas fa-envelope ml-2"></i>
+                        تواصل معنا
+                    </a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Page Header -->
+    <section class="relative overflow-hidden py-20 lg:py-32">
+        <div class="absolute inset-0 bg-gradient-to-br from-green-600 via-green-500 to-teal-500 animate-gradient"></div>
+        <div class="absolute inset-0 opacity-10">
+            <div class="absolute top-10 right-10 w-72 h-72 bg-white rounded-full blur-3xl animate-float"></div>
+            <div class="absolute bottom-10 left-10 w-96 h-96 bg-white rounded-full blur-3xl animate-float" style="animation-delay: 2s;"></div>
+        </div>
+
+        <div class="relative container mx-auto px-4 sm:px-6 lg:px-8 text-center text-white">
+            <div class="inline-flex items-center gap-2 px-4 py-2 bg-white/20 backdrop-blur-sm rounded-full border border-white/30 mb-6">
+                <i class="fas fa-envelope"></i>
+                <span class="text-sm font-bold">نموذج التواصل</span>
+            </div>
+            <h1 class="text-4xl lg:text-6xl font-black mb-6 animate-slide-up">
+                📩 تواصل معنا
+            </h1>
+            <p class="text-xl lg:text-2xl text-white/90 max-w-3xl mx-auto animate-slide-up" style="animation-delay: 0.2s;">
+                رأيك يهمنا! شاركنا أفكارك واقتراحاتك لتحسين الموقع
+            </p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-3 gap-8">
+                
+                <!-- Contact Form -->
+                <div class="lg:col-span-2">
+                    <div class="bg-gradient-to-br from-green-50 to-emerald-50 p-8 lg:p-12 rounded-3xl shadow-xl border-2 border-green-200">
+                        <h2 class="text-3xl font-black text-gray-900 mb-4">📝 أرسل لنا رسالة</h2>
+                        <p class="text-gray-600 mb-8 leading-relaxed">
+                            نحن متحمسون لسماع آرائك واقتراحاتك! املأ النموذج أدناه وسنرد عليك في أقرب وقت.
+                        </p>
+
+                        <form id="contactForm" class="space-y-6">
+                            <!-- Name -->
+                            <div>
+                                <label for="name" class="block text-gray-800 font-bold mb-2">الاسم الكامل *</label>
+                                <input type="text" id="name" name="name" required 
+                                    placeholder="اكتب اسمك هنا"
+                                    class="w-full px-6 py-4 bg-white border-2 border-green-200 rounded-xl0 focus:border-green-500 focus:ring-4 focus:ring-green-100 transition-all outline-none font-semibold text-gray-800">
+                            </div>
+
+                            <!-- Grade -->
+                            <div>
+                                <label for="grade" class="block text-gray-800 font-bold mb-2">الصف الدراسي *</label>
+                                <select id="grade" name="grade" required
+                                    class="w-full px-6 py-4 bg-white border-2 border-green-200 rounded-xl focus:border-green-500 focus:ring-4 focus:ring-green-100 transition-all outline-none font-semibold text-gray-800">
+                                    <option value="">اختر الصف</option>
+                                    <option value="first">الصف الأول الإعدادي</option>
+                                    <option value="second">الصف الثاني الإعدادي</option>
+                                    <option value="third">الصف الثالث الإعدادي</option>
+                                </select>
+                            </div>
+
+                            <!-- Email -->
+                            <div>
+                                <label for="email" class="block text-gray-800 font-bold mb-2">البريد الإلكتروني (اختياري)</label>
+                                <input type="email" id="email" name="email" 
+                                    placeholder="example@email.com"
+                                    class="w-full px-6 py-4 bg-white border-2 border-green-200 rounded-xl focus:border-green-500 focus:ring-4 focus:ring-green-100 transition-all outline-none font-semibold text-gray-800">
+                            </div>
+
+                            <!-- Message Type -->
+                            <div>
+                                <label class="block text-gray-800 font-bold mb-3">نوع الرسالة *</label>
+                                <div class="space-y-3">
+                                    <label class="flex items-center gap-3 p-4 bg-white border-2 border-green-200 rounded-xl cursor-pointer hover:border-green-400 hover:bg-green-50 transition-all">
+                                        <input type="radio" name="messageType" value="suggestion" required class="w-5 h-5 text-green-600">
+                                        <span class="font-bold text-gray-700">💡 اقتراح لتحسين الموقع</span>
+                                    </label>
+                                    <label class="flex items-center gap-3 p-4 bg-white border-2 border-green-200 rounded-xl cursor-pointer hover:border-green-400 hover:bg-green-50 transition-all">
+                                        <input type="radio" name="messageType" value="question" class="w-5 h-5 text-green-600">
+                                        <span class="font-bold text-gray-700">❓ سؤال عن المحتوى</span>
+                                    </label>
+                                    <label class="flex items-center gap-3 p-4 bg-white border-2 border-green-200 rounded-xl cursor-pointer hover:border-green-400 hover:bg-green-50 transition-all">
+                                        <input type="radio" name="messageType" value="content" class="w-5 h-5 text-green-600">
+                                        <span class="font-bold text-gray-700">➕ طلب إضافة محتوى جديد</span>
+                                    </label>
+                                    <label class="flex items-center gap-3 p-4 bg-white border-2 border-green-200 rounded-xl cursor-pointer hover:border-green-400 hover:bg-green-50 transition-all">
+                                        <input type="radio" name="messageType" value="bug" class="w-5 h-5 text-green-600">
+                                        <span class="font-bold text-gray-700">🐛 إبلاغ عن مشكلة تقنية</span>
+                                    </label>
+                                    <label class="flex items-center gap-3 p-4 bg-white border-2 border-green-200 rounded-xl cursor-pointer hover:border-green-400 hover:bg-green-50 transition-all">
+                                        <input type="radio" name="messageType" value="thanks" class="w-5 h-5 text-green-600">
+                                        <span class="font-bold text-gray-700">🙏 شكر وتقدير</span>
+                                    </label>
+                                </div>
+                            </div>
+
+                            <!-- Message -->
+                            <div>
+                                <label for="message" class="block text-gray-800 font-bold mb-2">الرسالة *</label>
+                                <textarea id="message" name="message" rows="6" required 
+                                    placeholder="اكتب رسالتك هنا..." maxlength="500"
+                                    class="w-full px-6 py-4 bg-white border-2 border-green-200 rounded-xl focus:border-green-500 focus:ring-4 focus:ring-green-100 transition-all outline-none font-semibold text-gray-800 resize-none"></textarea>
+                                <div class="text-right mt-2">
+                                    <span class="text-sm text-gray-600 font-bold">
+                                        <span id="charCount">0</span> / 500 حرف
+                                    </span>
+                                </div>
+                            </div>
+
+                            <!-- Submit Button -->
+                            <button type="submit" class="w-full px-8 py-5 bg-gradient-to-r from-green-600 to-emerald-600 text-white rounded-xl font-black text-lg shadow-xl hover:shadow-2xl transform hover:-translate-y-1 transition-all duration-300 flex items-center justify-center gap-3">
+                                <span>إرسال الرسالة</span>
+                                <span class="text-2xl">✉️</span>
+                            </button>
+                        </form>
+
+                        <!-- Success Message -->
+                        <div id="successMessage" class="hidden mt-8 p-8 bg-white rounded-2xl shadow-lg border-2 border-green-400 text-center">
+                            <div class="text-6xl mb-4">✅</div>
+                            <h3 class="text-2xl font-black text-gray-900 mb-3">تم إرسال رسالتك بنجاح!</h3>
+                            <p class="text-gray-600 leading-relaxed">شكراً لك على تواصلك معنا. سنراجع رسالتك ونرد عليك قريباً.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="lg:col-span-1 space-y-6">
+                    <div class="bg-white p-8 rounded-3xl shadow-lg card-hover">
+                        <h2 class="text-2xl font-black text-gray-900 mb-6">📞 معلومات التواصل</h2>
+                        
+                        <div class="space-y-4">
+                            <div class="p-6 bg-gradient-to-br from-blue-50 to-cyan-50 rounded-2xl border-2 border-blue-200">
+                                <div class="text-4xl mb-3 text-center">📧</div>
+                                <h3 class="text-lg font-black text-gray-800 mb-2 text-center">البريد الإلكتروني</h3>
+                                <p class="text-gray-700 text-center font-bold">info@childprotection.eg</p>
+                            </div>
+
+                            <div class="p-6 bg-gradient-to-br from-green-50 to-emerald-50 rounded-2xl border-2 border-green-200">
+                                <div class="text-4xl mb-3 text-center">🏫</div>
+                                <h3 class="text-lg font-black text-gray-800 mb-2 text-center">المشروع</h3>
+                                <p class="text-gray-700 text-center font-bold">مسابقة مواقع الويب<br>المرحلة الإعدادية 2026</p>
+                            </div>
+
+                            <div class="p-6 bg-gradient-to-br from-purple-50 to-pink-50 rounded-2xl border-2 border-purple-200">
+                                <div class="text-4xl mb-3 text-center">👨‍🎓</div>
+                                <h3 class="text-lg font-black text-gray-800 mb-2 text-center">المطور</h3>
+                                <p class="text-gray-700 text-center font-bold">عبدالله سليمان</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Social Links -->
+                    <div class="bg-gradient-to-br from-orange-50 to-red-50 p-8 rounded-3xl shadow-lg border-2 border-orange-200 card-hover">
+                        <h3 class="text-xl font-black text-gray-900 mb-4 text-center">مقالات ذات صلة</h3>
+                        <div class="grid grid-cols-4 gap-3">
+                            <a href="https://www.mohp.gov.eg/UserFiles/LibraryFiles/294384.pdf?utm_source=chatgpt.com" class="flex items-center justify-center w-full aspect-square text-white rounded-xl text-3xl transform hover:scale-110 transition-all" target="_blank">
+                                <img src="images/Health.webp" alt="Ministry of Health & Populations" class="w-20 h-20 object-contain">
+                            </a>
+                            <a href="https://2u.pw/gC2UL" class="flex items-center justify-center w-full aspect-square text-white rounded-xl text-3xl transform hover:scale-110 transition-all" target="_blank">
+                                <img src="images/Youm7.webp" alt="Youm 7" class="w-20 h-20 object-contain">
+                            </a>
+                            <a href="https://2u.pw/QDTtQx" class="flex items-center justify-center w-full aspect-square text-white rounded-xl text-3xl transform hover:scale-110 transition-all" target="_blank">
+                                <img src="images/agriculture.webp" alt="agriculture" class="w-25 h-25 object-contain">
+                            </a>
+                            <a href="https://www.elbalad.news/5710047?utm_source=chatgpt.com" class="flex items-center justify-center w-full aspect-square text-white rounded-xl text-3xl transform hover:scale-110 transition-all" target="_blank">
+                                <img src="images/sada.webp" alt="sada elbalad" class="w-20 h-20 object-contain">
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="py-20 bg-gray-50">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <div class="inline-flex items-center gap-2 px-4 py-2 bg-green-100 text-green-700 rounded-full font-bold mb-4">
+                    <i class="fas fa-question-circle text-xl"></i>
+                    <span>الأسئلة الشائعة</span>
+                </div>
+                <h2 class="text-4xl lg:text-5xl font-black text-gray-900">
+                    ❓ أسئلة شائعة (FAQ)
+                </h2>
+            </div>
+
+            <div class="max-w-4xl mx-auto space-y-4">
+                <!-- FAQ 1 -->
+                <div class="faq-item bg-white rounded-2xl shadow-lg overflow-hidden border-2 border-gray-200 hover:border-green-400 transition-all">
+                    <button class="faq-question w-full text-right p-6 flex items-center justify-between hover:bg-green-50 transition-colors">
+                        <h3 class="text-xl font-black text-gray-900">هل يمكنني طباعة المحتوى؟</h3>
+                        <span class="faq-toggle text-3xl font-bold text-green-600">+</span>
+                    </button>
+                    <div class="faq-answer hidden px-6 pb-6">
+                        <p class="text-gray-700 leading-relaxed">نعم، كل المحتوى الموجود في الموقع مجاني ويمكن طباعته للاستخدام الشخصي والتعليمي.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ 2 -->
+                <div class="faq-item bg-white rounded-2xl shadow-lg overflow-hidden border-2 border-gray-200 hover:border-green-400 transition-all">
+                    <button class="faq-question w-full text-right p-6 flex items-center justify-between hover:bg-green-50 transition-colors">
+                        <h3 class="text-xl font-black text-gray-900">هل هناك تطبيق للموبايل؟</h3>
+                        <span class="faq-toggle text-3xl font-bold text-green-600">+</span>
+                    </button>
+                    <div class="faq-answer hidden px-6 pb-6">
+                        <p class="text-gray-700 leading-relaxed">الموقع متجاوب بالكامل ويعمل بكفاءة على جميع الأجهزة: الموبايل، التابلت، والكمبيوتر.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ 3 -->
+                <div class="faq-item bg-white rounded-2xl shadow-lg overflow-hidden border-2 border-gray-200 hover:border-green-400 transition-all">
+                    <button class="faq-question w-full text-right p-6 flex items-center justify-between hover:bg-green-50 transition-colors">
+                        <h3 class="text-xl font-black text-gray-900">كيف أحصل على نصائح إضافية؟</h3>
+                        <span class="faq-toggle text-3xl font-bold text-green-600">+</span>
+                    </button>
+                    <div class="faq-answer hidden px-6 pb-6">
+                        <p class="text-gray-700 leading-relaxed">تابع الموقع بانتظام! نحن نعمل على إضافة محتوى جديد ومفيد باستمرار.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ 4 -->
+                <div class="faq-item bg-white rounded-2xl shadow-lg overflow-hidden border-2 border-gray-200 hover:border-green-400 transition-all">
+                    <button class="faq-question w-full text-right p-6 flex items-center justify-between hover:bg-green-50 transition-colors">
+                        <h3 class="text-xl font-black text-gray-900">هل المعلومات موثوقة علمياً؟</h3>
+                        <span class="faq-toggle text-3xl font-bold text-green-600">+</span>
+                    </button>
+                    <div class="faq-answer hidden px-6 pb-6">
+                        <p class="text-gray-700 leading-relaxed">نعم، جميع المعلومات مبنية على دراسات علمية ونصائح صحية معتمدة. ولكن يُنصح دائماً باستشارة الطبيب في الحالات الخاصة.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ 5 -->
+                <div class="faq-item bg-white rounded-2xl shadow-lg overflow-hidden border-2 border-gray-200 hover:border-green-400 transition-all">
+                    <button class="faq-question w-full text-right p-6 flex items-center justify-between hover:bg-green-50 transition-colors">
+                        <h3 class="text-xl font-black text-gray-900">كم مدة الرد على الرسائل؟</h3>
+                        <span class="faq-toggle text-3xl font-bold text-green-600">+</span>
+                    </button>
+                    <div class="faq-answer hidden px-6 pb-6">
+                        <p class="text-gray-700 leading-relaxed">نحاول الرد على جميع الرسائل خلال 24-48 ساعة من استلامها.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ 6 -->
+                <div class="faq-item bg-white rounded-2xl shadow-lg overflow-hidden border-2 border-gray-200 hover:border-green-400 transition-all">
+                    <button class="faq-question w-full text-right p-6 flex items-center justify-between hover:bg-green-50 transition-colors">
+                        <h3 class="text-xl font-black text-gray-900">هل يمكنني المساهمة بمحتوى؟</h3>
+                        <span class="faq-toggle text-3xl font-bold text-green-600">+</span>
+                    </button>
+                    <div class="faq-answer hidden px-6 pb-6">
+                        <p class="text-gray-700 leading-relaxed">بالتأكيد! نرحب بأفكارك واقتراحاتك. استخدم نموذج التواصل أعلاه وحدد "طلب إضافة محتوى جديد".</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <div class="inline-flex items-center gap-2 px-4 py-2 bg-purple-100 text-purple-700 rounded-full font-bold mb-4">
+                    <i class="fas fa-comments text-xl"></i>
+                    <span>آراء الطلاب</span>
+                </div>
+                <h2 class="text-4xl lg:text-5xl font-black text-gray-900">
+                    💬 ماذا قال الطلاب عنا
+                </h2>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Testimonial 1 -->
+                <div class="bg-gradient-to-br from-blue-50 to-cyan-50 p-8 rounded-3xl shadow-lg border-2 border-blue-200 card-hover">
+                    <div class="flex justify-center mb-6">
+                        <img src="images/ahmed.webp" alt="أحمد" class="w-24 h-24 rounded-full border-4 border-white shadow-xl">
+                    </div>
+                    <p class="text-gray-700 leading-relaxed mb-6 text-center italic">
+                        "الموقع ده غير حياتي! النصائح بسيطة وسهلة التطبيق، ودرجاتي اتحسنت كتير بعد ما بدأت أهتم بصحتي."
+                    </p>
+                    <h4 class="text-xl font-black text-gray-900 text-center">أحمد محمد</h4>
+                    <p class="text-gray-600 text-center font-bold mb-3">الصف الثالث الإعدادي</p>
+                    <div class="text-center text-2xl">⭐⭐⭐⭐⭐</div>
+                </div>
+
+                <!-- Testimonial 2 -->
+                <div class="bg-gradient-to-br from-pink-50 to-rose-50 p-8 rounded-3xl shadow-lg border-2 border-pink-200 card-hover">
+                    <div class="flex justify-center mb-6">
+                        <img src="images/Nour.webp" alt="نور" class="w-24 h-24 rounded-full border-4 border-white shadow-xl">
+                    </div>
+                    <p class="text-gray-700 leading-relaxed mb-6 text-center italic">
+                        "كنت بعاني من الصداع الدائم، لكن التمارين والنصائح ساعدتني جداً. شكراً على المجهود الرائع!"
+                    </p>
+                    <h4 class="text-xl font-black text-gray-900 text-center">نور عبدالرحمن</h4>
+                    <p class="text-gray-600 text-center font-bold mb-3">الصف الثاني الإعدادي</p>
+                    <div class="text-center text-2xl">⭐⭐⭐⭐⭐</div>
+                </div>
+
+                <!-- Testimonial 3 -->
+                <div class="bg-gradient-to-br from-green-50 to-emerald-50 p-8 rounded-3xl shadow-lg border-2 border-green-200 card-hover">
+                    <div class="flex justify-center mb-6">
+                        <img src="images/karim.webp" alt="كريم" class="w-24 h-24 rounded-full border-4 border-white shadow-xl">
+                    </div>
+                    <p class="text-gray-700 leading-relaxed mb-6 text-center italic">
+                        "الوجبات الصحية لذيذة وسهلة التحضير! أمي بقت تعملهم ليا كل يوم وأنا حاسس بفرق كبير في طاقتي."
+                    </p>
+                    <h4 class="text-xl font-black text-gray-900 text-center">كريم حسن</h4>
+                    <p class="text-gray-600 text-center font-bold mb-3">الصف الأول الإعدادي</p>
+                    <div class="text-center text-2xl">⭐⭐⭐⭐⭐</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="py-20 bg-gradient-to-br from-purple-600 via-indigo-500 to-blue-500">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-3xl mx-auto text-center text-white">
+                <div class="text-6xl mb-6">📬</div>
+                <h2 class="text-4xl lg:text-5xl font-black mb-4">اشترك في النشرة الإخبارية</h2>
+                <p class="text-xl mb-8 opacity-90">احصل على نصائح صحية جديدة ومحتوى حصري مباشرة في بريدك الإلكتروني!</p>
+                
+                <form class="flex flex-col sm:flex-row gap-4 max-w-2xl mx-auto mb-6">
+                    <input type="email" placeholder="أدخل بريدك الإلكتروني" required
+                        class="flex-1 px-6 py-4 rounded-xl text-gray-800 font-bold outline-none focus:ring-4 focus:ring-white/50">
+                    <button type="submit" class="px-8 py-4 bg-white text-purple-600 rounded-xl font-black hover:bg-gray-100 transform hover:scale-105 transition-all shadow-xl">
+                        اشترك الآن
+                    </button>
+                </form>
+                
+                <p class="text-sm opacity-75">لن نشارك بريدك الإلكتروني مع أي طرف ثالث. نحترم خصوصيتك!</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white pt-20 pb-10">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-3 gap-12 mb-12">
+                <div>
+                    <div class="flex items-center gap-3 mb-6">
+                        <div class="w-28 h-28  from-primary-500 to-secondary-500 rounded-2xl flex items-center justify-center text-2xl">
+                            <img src="images/logo.webp" alt="شعار الموقع" class="w-24 h-24 object-contain">
+                        </div>
+                        <h3 class="text-2xl font-black">دليل الحياة الصحية</h3>
+                    </div>
+                    <p class="text-gray-400 leading-relaxed">
+                        موقع تعليمي يهدف إلى مساعدة طلاب المرحلة الإعدادية على تحقيق التوازن بين النجاح الدراسي والصحة الجيدة.
+                    </p>
+                </div>
+
+                <div>
+                    <h3 class="text-xl font-black mb-6">روابط سريعة</h3>
+                    <ul class="space-y-3">
+                        <li><a href="index.html" class="text-gray-400 hover:text-primary-400 transition-colors flex items-center gap-2">
+                            <i class="fas fa-chevron-left text-xs"></i>
+                            <span>الرئيسية</span>
+                        </a></li>
+                        <li><a href="meals.html" class="text-gray-400 hover:text-primary-400 transition-colors flex items-center gap-2">
+                            <i class="fas fa-chevron-left text-xs"></i>
+                            <span>الوجبات الصحية</span>
+                        </a></li>
+                        <li><a href="exercises.html" class="text-gray-400 hover:text-primary-400 transition-colors flex items-center gap-2">
+                            <i class="fas fa-chevron-left text-xs"></i>
+                            <span>التمارين</span>
+                        </a></li>
+                        <li><a href="tips.html" class="text-gray-400 hover:text-primary-400 transition-colors flex items-center gap-2">
+                            <i class="fas fa-chevron-left text-xs"></i>
+                            <span>النصائح</span>
+                        </a></li>
+                        <li><a href="contact.html" class="text-gray-400 hover:text-primary-400 transition-colors flex items-center gap-2">
+                            <i class="fas fa-chevron-left text-xs"></i>
+                            <span>تواصل معنا</span>
+                        </a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="text-xl font-black mb-6">رؤيتنا</h3>
+                    <p class="text-gray-400 leading-relaxed mb-6">
+                        بناء جيل من الطلاب الأصحاء المتفوقين الذين يدركون أهمية الصحة في رحلتهم التعليمية.
+                    </p>
+                    <div class="flex gap-3">
+                        <a href="https://www.facebook.com/abdullah.soliman.329839" class="w-12 h-12 bg-gray-800 hover:bg-blue-600 rounded-xl flex items-center justify-center transition-colors" target="_blank">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="https://x.com/Lawyer_RIP" class="w-12 h-12 bg-gray-800 hover:bg-sky-400 rounded-xl flex items-center justify-center transition-colors" target="_blank">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="https://www.instagram.com/as__.__1?igsh=ODd0aGpmYXU5bWtz&utm_source=qr" class="w-12 h-12 bg-gray-800 hover:bg-purple-600 rounded-xl flex items-center justify-center transition-colors" target="_blank">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="border-t border-gray-800 pt-8 text-center">
+                <p class="text-gray-400 mb-2">
+                    © 2026 جميع الحقوق محفوظة لـ: <strong class="text-white">عبدالله سليمان</strong>
+                </p>
+                <p class="text-sm text-gray-500 mb-3">
+                    مشروع تعليمي مقدم لمسابقة مواقع الويب - المرحلة الإعدادية
+                </p>
+                <p class="text-lg font-bold text-primary-400">
+                    💪 "النجاح يبدأ بجسم صحي وعقل سليم"
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script>
+        // Mobile Menu
+        document.getElementById('mobile-menu-btn').addEventListener('click', function() {
+            document.getElementById('mobile-menu').classList.toggle('hidden');
+        });
+
+        // Character Counter
+        const messageInput = document.getElementById('message');
+        const charCount = document.getElementById('charCount');
+        
+        messageInput.addEventListener('input', function() {
+            charCount.textContent = this.value.length;
+        });
+
+        // FAQ Accordion
+        document.addEventListener('DOMContentLoaded', function() {
+            const faqItems = document.querySelectorAll('.faq-item');
+
+            faqItems.forEach(item => {
+                const question = item.querySelector('.faq-question');
+                const answer = item.querySelector('.faq-answer');
+                const toggle = item.querySelector('.faq-toggle');
+
+                question.addEventListener('click', () => {
+                    const isActive = !answer.classList.contains('hidden');
+                    
+                    // Close all other items
+                    faqItems.forEach(otherItem => {
+                        otherItem.querySelector('.faq-answer').classList.add('hidden');
+                        otherItem.querySelector('.faq-toggle').textContent = '+';
+                    });
+
+                    // Toggle current item
+                    if (!isActive) {
+                        answer.classList.remove('hidden');
+                        toggle.textContent = '−';
+                    }
+                });
+            });
+        });
+
+        // Contact Form Submission
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Hide form
+            this.classList.add('hidden');
+            
+            // Show success message
+            document.getElementById('successMessage').classList.remove('hidden');
+            
+            // Optional: Reset form after 5 seconds
+            setTimeout(() => {
+                this.reset();
+                charCount.textContent = '0';
+                this.classList.remove('hidden');
+                document.getElementById('successMessage').classList.add('hidden');
+            }, 5000);
+        });
+    </script>
+    <script src="JS/script.js"></script>
+</body>
+</html>

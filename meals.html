@@ -1,0 +1,1269 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="وجبات صحية للطلاب - سريعة ولذيذة ومغذية">
+    <title>الوجبات الصحية - دليل الحياة الصحية للطلاب</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800;900&display=swap" rel="stylesheet">
+    
+    <!-- Google fonts offline -->
+    <link href="Fonts/Myfont.ttf" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <!-- File Offline -->
+    <link rel="stylesheet" href="CSS/Abdo.css">
+
+    <!-- Tailwind Config -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'cairo': ['Cairo', 'sans-serif'],
+                    },
+                    colors: {
+                        primary: {
+                            50: '#e8f5e9',
+                            100: '#c8e6c9',
+                            200: '#a5d6a7',
+                            300: '#81c784',
+                            400: '#66bb6a',
+                            500: '#4caf50',
+                            600: '#43a047',
+                            700: '#388e3c',
+                            800: '#2e7d32',
+                            900: '#1b5e20',
+                        },
+                        secondary: {
+                            50: '#fff3e0',
+                            100: '#ffe0b2',
+                            200: '#ffcc80',
+                            300: '#ffb74d',
+                            400: '#ffa726',
+                            500: '#ff9800',
+                            600: '#fb8c00',
+                            700: '#f57c00',
+                            800: '#ef6c00',
+                            900: '#e65100',
+                        },
+                    },
+                    animation: {
+                        'gradient': 'gradient 8s linear infinite',
+                        'float': 'float 6s ease-in-out infinite',
+                        'pulse-slow': 'pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+                        'bounce-slow': 'bounce 2s infinite',
+                        'slide-up': 'slideUp 0.5s ease-out',
+                        'slide-down': 'slideDown 0.5s ease-out',
+                        'scale-in': 'scaleIn 0.5s ease-out',
+                    },
+                    keyframes: {
+                        gradient: {
+                            '0%, 100%': { backgroundPosition: '0% 50%' },
+                            '50%': { backgroundPosition: '100% 50%' },
+                        },
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0px)' },
+                            '50%': { transform: 'translateY(-20px)' },
+                        },
+                        slideUp: {
+                            '0%': { transform: 'translateY(100px)', opacity: '0' },
+                            '100%': { transform: 'translateY(0)', opacity: '1' },
+                        },
+                        slideDown: {
+                            '0%': { transform: 'translateY(-100px)', opacity: '0' },
+                            '100%': { transform: 'translateY(0)', opacity: '1' },
+                        },
+                        scaleIn: {
+                            '0%': { transform: 'scale(0.9)', opacity: '0' },
+                            '100%': { transform: 'scale(1)', opacity: '1' },
+                        },
+                    },
+                }
+            }
+        }
+    </script>
+    
+    <style>
+        body {
+            font-family: 'Cairo', sans-serif;
+        }
+        
+        .gradient-text {
+            background: linear-gradient(135deg, #4caf50, #2196f3);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .card-hover {
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        
+        .card-hover:hover {
+            transform: translateY(-10px) scale(1.02);
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.15);
+        }
+        
+        @keyframes gradient {
+            0%, 100% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+        }
+        
+        .animate-gradient {
+            background-size: 200% 200%;
+            animation: gradient 8s ease infinite;
+        }
+
+        @media print {
+            body * {
+                visibility: hidden;
+            }
+            #printArea, #printArea * {
+                visibility: visible;
+            }
+            #printArea {
+                position: absolute;
+                left: 0;
+                top: 0;
+                width: 100%;
+            }
+            .no-print {
+                display: none !important;
+            }
+        }
+    </style>
+</head>
+<body class="bg-gradient-to-br from-gray-50 via-white to-gray-100">
+
+    <!-- Header -->
+    <header class="sticky top-0 z-50 bg-white/80 backdrop-blur-xl shadow-lg border-b border-gray-100 animate-slide-down">
+        <nav class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <!-- Logo -->
+                <div class="flex items-center gap-3 group">
+                    <div class="relative">
+                        <img src="images/logo.webp" alt="شعار الموقع" class="relative w-16 h-16 rounded-2xl shadow-lg transform group-hover:scale-110 transition-transform duration-300">
+                    </div>
+                    <div>
+                        <h1 class="text-2xl font-black gradient-text">دليل الحياة الصحية</h1>
+                        <p class="text-xs text-gray-500 font-semibold">للطلاب الأصحاء المتفوقين</p>
+                    </div>
+                </div>
+
+                <!-- Desktop Navigation -->
+                <div class="hidden lg:flex items-center gap-2">
+                    <a href="index.html" class="px-6 py-3 text-gray-700 hover:text-primary-600 rounded-xl font-bold hover:bg-primary-50 transition-all duration-300">
+                        <i class="fas fa-home ml-2"></i>
+                        الرئيسية
+                    </a>
+                    <a href="meals.html" class="relative px-6 py-3 text-white bg-gradient-to-r from-primary-600 to-primary-500 rounded-xl font-bold shadow-lg hover:shadow-xl transform hover:-translate-y-0.5 transition-all duration-300">
+                        <i class="fas fa-utensils ml-2"></i>
+                        وجبات صحية
+                    </a>
+                    <a href="exercises.html" class="px-6 py-3 text-gray-700 hover:text-primary-600 rounded-xl font-bold hover:bg-primary-50 transition-all duration-300">
+                        <i class="fas fa-dumbbell ml-2"></i>
+                        التمارين
+                    </a>
+                    <a href="tips.html" class="px-6 py-3 text-gray-700 hover:text-primary-600 rounded-xl font-bold hover:bg-primary-50 transition-all duration-300">
+                        <i class="fas fa-lightbulb ml-2"></i>
+                        النصائح
+                    </a>
+                    <a href="contact.html" class="px-6 py-3 text-white bg-gradient-to-r from-secondary-600 to-secondary-500 rounded-xl font-bold shadow-lg hover:shadow-xl transform hover:-translate-y-0.5 transition-all duration-300">
+                        <i class="fas fa-envelope ml-2"></i>
+                        تواصل معنا
+                    </a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-btn" class="lg:hidden p-3 rounded-xl bg-primary-100 text-primary-700 hover:bg-primary-200 transition-colors">
+                    <i class="fas fa-bars text-xl"></i>
+                </button>
+            </div>
+
+            <!-- Mobile Navigation -->
+            <div id="mobile-menu" class="hidden lg:hidden pb-4 animate-slide-down">
+                <div class="flex flex-col gap-2">
+                    <a href="index.html" class="px-6 py-3 text-gray-700 hover:bg-primary-50 rounded-xl font-bold">
+                        <i class="fas fa-home ml-2"></i>
+                        الرئيسية
+                    </a>
+                    <a href="meals.html" class="px-6 py-3 text-white bg-gradient-to-r from-primary-600 to-primary-500 rounded-xl font-bold">
+                        <i class="fas fa-utensils ml-2"></i>
+                        وجبات صحية
+                    </a>
+                    <a href="exercises.html" class="px-6 py-3 text-gray-700 hover:bg-primary-50 rounded-xl font-bold">
+                        <i class="fas fa-dumbbell ml-2"></i>
+                        التمارين
+                    </a>
+                    <a href="tips.html" class="px-6 py-3 text-gray-700 hover:bg-primary-50 rounded-xl font-bold">
+                        <i class="fas fa-lightbulb ml-2"></i>
+                        النصائح
+                    </a>
+                    <a href="contact.html" class="px-6 py-3 text-white bg-gradient-to-r from-secondary-600 to-secondary-500 rounded-xl font-bold">
+                        <i class="fas fa-envelope ml-2"></i>
+                        تواصل معنا
+                    </a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Page Header -->
+    <section class="relative overflow-hidden py-20 lg:py-32">
+        <div class="absolute inset-0 bg-gradient-to-br from-green-600 via-green-500 to-teal-500 animate-gradient"></div>
+        <div class="absolute inset-0 opacity-10">
+            <div class="absolute top-10 right-10 w-72 h-72 bg-white rounded-full blur-3xl animate-float"></div>
+            <div class="absolute bottom-10 left-10 w-96 h-96 bg-white rounded-full blur-3xl animate-float" style="animation-delay: 2s;"></div>
+        </div>
+
+        <div class="relative container mx-auto px-4 sm:px-6 lg:px-8 text-center text-white">
+            <div class="inline-flex items-center gap-2 px-4 py-2 bg-white/20 backdrop-blur-sm rounded-full border border-white/30 mb-6">
+                <i class="fas fa-utensils"></i>
+                <span class="text-sm font-bold">دليل الوجبات الصحية</span>
+            </div>
+            <h1 class="text-4xl lg:text-6xl font-black mb-6 animate-slide-up">
+                🥗 وجبات صحية وسريعة للطلاب
+            </h1>
+            <p class="text-xl lg:text-2xl text-white/90 max-w-3xl mx-auto animate-slide-up" style="animation-delay: 0.2s;">
+                اكتشف وجبات لذيذة ومغذية تساعدك على التركيز والنجاح
+            </p>
+        </div>
+    </section>
+
+    <!-- Introduction -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <div class="inline-flex items-center gap-2 px-4 py-2 bg-green-100 text-green-700 rounded-full font-bold mb-4">
+                    <i class="fas fa-book-open text-xl"></i>
+                    <span>معلومات مهمة</span>
+                </div>
+                <h2 class="text-4xl lg:text-5xl font-black text-gray-900 mb-6">
+                    📖 لماذا الأكل الصحي مهم للطالب؟
+                </h2>
+                <p class="text-xl text-gray-600 max-w-4xl mx-auto leading-relaxed">
+                    الدماغ يستهلك <span class="font-bold text-green-600">20%</span> من طاقة الجسم! لذلك، ما تأكله يؤثر بشكل مباشر على قدرتك 
+                    على التفكير والتذكر. الأطعمة الصحية تحتوي على الفيتامينات والمعادن التي يحتاجها 
+                    عقلك ليعمل بكفاءة عالية.
+                </p>
+            </div>
+
+            <!-- Nutrients Grid -->
+            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-6">
+                <div class="group bg-gradient-to-br from-amber-50 to-orange-50 p-6 rounded-3xl border-2 border-amber-200 text-center card-hover">
+                    <div class="text-5xl mb-4 transform group-hover:scale-110 transition-transform">🥜</div>
+                    <h3 class="text-xl font-black text-gray-900 mb-2">البروتين</h3>
+                    <p class="text-gray-700 text-sm">يبني العضلات ويساعد على التركيز</p>
+                </div>
+
+                <div class="group bg-gradient-to-br from-orange-50 to-red-50 p-6 rounded-3xl border-2 border-orange-200 text-center card-hover">
+                    <div class="text-5xl mb-4 transform group-hover:scale-110 transition-transform">🍊</div>
+                    <h3 class="text-xl font-black text-gray-900 mb-2">الفيتامينات</h3>
+                    <p class="text-gray-700 text-sm">تقوي المناعة وتحارب التعب</p>
+                </div>
+
+                <div class="group bg-gradient-to-br from-green-50 to-emerald-50 p-6 rounded-3xl border-2 border-green-200 text-center card-hover">
+                    <div class="text-5xl mb-4 transform group-hover:scale-110 transition-transform">🥑</div>
+                    <h3 class="text-xl font-black text-gray-900 mb-2">الدهون الصحية</h3>
+                    <p class="text-gray-700 text-sm">تحسن وظائف الدماغ</p>
+                </div>
+
+                <div class="group bg-gradient-to-br from-yellow-50 to-amber-50 p-6 rounded-3xl border-2 border-yellow-200 text-center card-hover">
+                    <div class="text-5xl mb-4 transform group-hover:scale-110 transition-transform">🍞</div>
+                    <h3 class="text-xl font-black text-gray-900 mb-2">الكربوهيدرات</h3>
+                    <p class="text-gray-700 text-sm">توفر طاقة مستدامة</p>
+                </div>
+
+                <div class="group bg-gradient-to-br from-blue-50 to-cyan-50 p-6 rounded-3xl border-2 border-blue-200 text-center card-hover">
+                    <div class="text-5xl mb-4 transform group-hover:scale-110 transition-transform">💧</div>
+                    <h3 class="text-xl font-black text-gray-900 mb-2">الماء</h3>
+                    <p class="text-gray-700 text-sm">ضروري لكل وظائف الجسم</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Meals Section -->
+    <section class="py-20 bg-gray-50">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <!-- Section Title -->
+            <div class="text-center mb-16">
+                <h2 class="text-4xl lg:text-5xl font-black text-gray-900 mb-4">
+                    🍽️ قائمة الوجبات الصحية
+                </h2>
+                <p class="text-xl text-gray-600">وجبات سريعة ولذيذة ومغذية</p>
+            </div>
+
+            <!-- Breakfast -->
+            <div class="mb-20">
+                <div class="flex items-center gap-4 mb-8">
+                    <div class="w-16 h-16 bg-gradient-to-br from-yellow-400 to-orange-500 rounded-2xl flex items-center justify-center text-3xl shadow-lg">
+                        🥪
+                    </div>
+                    <h3 class="text-3xl font-black text-gray-900">وجبات الفطور</h3>
+                </div>
+
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Meal 1 -->
+                    <div class="group bg-white rounded-3xl shadow-lg hover:shadow-2xl overflow-hidden card-hover">
+                        <div class="relative h-56 overflow-hidden">
+                            <img src="images/banana.webp" alt="سندوتش موز" class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-500">
+                            <div class="absolute top-4 right-4 bg-green-500 text-white px-4 py-2 rounded-full text-sm font-bold shadow-lg">
+                                <i class="fas fa-clock ml-1"></i>
+                                5 دقائق
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <h4 class="text-2xl font-black text-gray-900 mb-3">سندوتش موز وزبدة فول سوداني</h4>
+                            <div class="flex items-center gap-3 mb-4">
+                                <span class="px-4 py-2 bg-blue-100 text-blue-700 rounded-full text-sm font-bold">
+                                    🎯 طاقة وتركيز
+                                </span>
+                            </div>
+                            <p class="text-gray-700 leading-relaxed mb-6">
+                                موزة + توست + زبدة فول سوداني = وجبة مثالية! الموز غني بالبوتاسيوم الذي يحسن وظائف الدماغ.
+                            </p>
+                            <button onclick="showMeal('meal1')" class="w-full px-6 py-3 bg-gradient-to-r from-primary-600 to-primary-500 text-white rounded-xl font-bold hover:shadow-lg transform hover:-translate-y-1 transition-all duration-300">
+                                <i class="fas fa-info-circle ml-2"></i>
+                                عرض التفاصيل
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Meal 2 -->
+                    <div class="group bg-white rounded-3xl shadow-lg hover:shadow-2xl overflow-hidden card-hover">
+                        <div class="relative h-56 overflow-hidden">
+                            <img src="images/egg.webp" alt="بيض مسلوق" class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-500">
+                            <div class="absolute top-4 right-4 bg-green-500 text-white px-4 py-2 rounded-full text-sm font-bold shadow-lg">
+                                <i class="fas fa-clock ml-1"></i>
+                                10 دقائق
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <h4 class="text-2xl font-black text-gray-900 mb-3">بيض مسلوق مع خبز وخضار</h4>
+                            <div class="flex items-center gap-3 mb-4">
+                                <span class="px-4 py-2 bg-purple-100 text-purple-700 rounded-full text-sm font-bold">
+                                    🎯 بروتين عالي
+                                </span>
+                            </div>
+                            <p class="text-gray-700 leading-relaxed mb-6">
+                                2 بيضة مسلوقة مع خبز كامل وخضار. البيض مصدر ممتاز للبروتين والكولين الذي يحسن الذاكرة.
+                            </p>
+                            <button onclick="showMeal('meal2')" class="w-full px-6 py-3 bg-gradient-to-r from-primary-600 to-primary-500 text-white rounded-xl font-bold hover:shadow-lg transform hover:-translate-y-1 transition-all duration-300">
+                                <i class="fas fa-info-circle ml-2"></i>
+                                عرض التفاصيل
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Snacks -->
+            <div class="mb-20">
+                <div class="flex items-center gap-4 mb-8">
+                    <div class="w-16 h-16 bg-gradient-to-br from-pink-400 to-purple-500 rounded-2xl flex items-center justify-center text-3xl shadow-lg">
+                        🥤
+                    </div>
+                    <h3 class="text-3xl font-black text-gray-900">وجبات خفيفة (Snacks)</h3>
+                </div>
+
+                <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                    <!-- Snack 1 -->
+                    <div class="group bg-white rounded-3xl shadow-lg hover:shadow-2xl overflow-hidden card-hover">
+                        <div class="relative h-48 overflow-hidden">
+                            <img src="images/yogurt.webp" alt="زبادي" class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-500">
+                            <div class="absolute top-4 right-4 bg-green-500 text-white px-3 py-1 rounded-full text-xs font-bold">
+                                3 دقائق
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <h4 class="text-xl font-black text-gray-900 mb-3">زبادي بالعسل والمكسرات</h4>
+                            <span class="inline-block px-3 py-1 bg-blue-100 text-blue-700 rounded-full text-xs font-bold mb-3">
+                                يقوي الذاكرة
+                            </span>
+                            <p class="text-gray-700 text-sm leading-relaxed mb-4">
+                                زبادي طبيعي + عسل + مكسرات. غني بالبروبيوتيك المفيد للهضم والدماغ.
+                            </p>
+                            <button onclick="showMeal('meal3')" class="w-full px-4 py-2 bg-primary-600 text-white rounded-xl font-bold text-sm hover:bg-primary-700 transition-colors">
+                                عرض التفاصيل
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Snack 2 -->
+                    <div class="group bg-white rounded-3xl shadow-lg hover:shadow-2xl overflow-hidden card-hover">
+                        <div class="relative h-48 overflow-hidden">
+                            <img src="images/apple.webp" alt="تفاح" class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-500">
+                            <div class="absolute top-4 right-4 bg-green-500 text-white px-3 py-1 rounded-full text-xs font-bold">
+                                2 دقيقة
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <h4 class="text-xl font-black text-gray-900 mb-3">تفاح مع زبدة اللوز</h4>
+                            <span class="inline-block px-3 py-1 bg-green-100 text-green-700 rounded-full text-xs font-bold mb-3">
+                                يمنع الجوع
+                            </span>
+                            <p class="text-gray-700 text-sm leading-relaxed mb-4">
+                                تفاحة مقطعة + زبدة لوز. التفاح غني بالألياف وزبدة اللوز توفر دهون صحية.
+                            </p>
+                            <button onclick="showMeal('meal4')" class="w-full px-4 py-2 bg-primary-600 text-white rounded-xl font-bold text-sm hover:bg-primary-700 transition-colors">
+                                عرض التفاصيل
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Snack 3 -->
+                    <div class="group bg-white rounded-3xl shadow-lg hover:shadow-2xl overflow-hidden card-hover">
+                        <div class="relative h-48 overflow-hidden">
+                            <img src="images/milk.webp" alt="سموثي" class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-500">
+                            <div class="absolute top-4 right-4 bg-green-500 text-white px-3 py-1 rounded-full text-xs font-bold">
+                                5 دقائق
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <h4 class="text-xl font-black text-gray-900 mb-3">سموثي الفواكه والحليب</h4>
+                            <span class="inline-block px-3 py-1 bg-orange-100 text-orange-700 rounded-full text-xs font-bold mb-3">
+                                طاقة فورية
+                            </span>
+                            <p class="text-gray-700 text-sm leading-relaxed mb-4">
+                                موز + فراولة + حليب + عسل. مشروب مغذٍ مليء بالفيتامينات سهل الهضم.
+                            </p>
+                            <button onclick="showMeal('meal5')" class="w-full px-4 py-2 bg-primary-600 text-white rounded-xl font-bold text-sm hover:bg-primary-700 transition-colors">
+                                عرض التفاصيل
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Snack 4 -->
+                    <div class="group bg-white rounded-3xl shadow-lg hover:shadow-2xl overflow-hidden card-hover">
+                        <div class="relative h-48 overflow-hidden">
+                            <img src="images/Nuts.webp" alt="مكسرات" class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-500">
+                            <div class="absolute top-4 right-4 bg-green-500 text-white px-3 py-1 rounded-full text-xs font-bold">
+                                1 دقيقة
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <h4 class="text-xl font-black text-gray-900 mb-3">حفنة مكسرات مشكلة</h4>
+                            <span class="inline-block px-3 py-1 bg-red-100 text-red-700 rounded-full text-xs font-bold mb-3">
+                                طاقة سريعة
+                            </span>
+                            <p class="text-gray-700 text-sm leading-relaxed mb-4">
+                                لوز + جوز + كاجو. المكسرات غنية بالأوميجا 3 والبروتين والدهون الصحية.
+                            </p>
+                            <button onclick="showMeal('meal6')" class="w-full px-4 py-2 bg-primary-600 text-white rounded-xl font-bold text-sm hover:bg-primary-700 transition-colors">
+                                عرض التفاصيل
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Lunch -->
+            <div class="mb-20">
+                <div class="flex items-center gap-4 mb-8">
+                    <div class="w-16 h-16 bg-gradient-to-br from-green-400 to-teal-500 rounded-2xl flex items-center justify-center text-3xl shadow-lg">
+                        🌯
+                    </div>
+                    <h3 class="text-3xl font-black text-gray-900">وجبات الغداء الخفيفة</h3>
+                </div>
+
+                <div class="grid md:grid-cols-2 gap-8">
+                    <!-- Lunch 1 -->
+                    <div class="group bg-white rounded-3xl shadow-lg hover:shadow-2xl overflow-hidden card-hover">
+                        <div class="relative h-56 overflow-hidden">
+                            <img src="images/cheese.webp" alt="ساندوتش جبنة" class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-500">
+                            <div class="absolute top-4 right-4 bg-green-500 text-white px-4 py-2 rounded-full text-sm font-bold shadow-lg">
+                                5 دقائق
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <h4 class="text-2xl font-black text-gray-900 mb-3">ساندوتش جبنة قريش مع خضار</h4>
+                            <span class="px-4 py-2 bg-purple-100 text-purple-700 rounded-full text-sm font-bold inline-block mb-4">
+                                يقوي الجسم
+                            </span>
+                            <p class="text-gray-700 leading-relaxed mb-6">
+                                جبنة قريش + خبز كامل + خضروات. الجبنة القريش قليلة الدسم وغنية بالبروتين والكالسيوم.
+                            </p>
+                            <button onclick="showMeal('meal7')" class="w-full px-6 py-3 bg-gradient-to-r from-primary-600 to-primary-500 text-white rounded-xl font-bold hover:shadow-lg transition-all">
+                                عرض التفاصيل
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Lunch 2 -->
+                    <div class="group bg-white rounded-3xl shadow-lg hover:shadow-2xl overflow-hidden card-hover">
+                        <div class="relative h-56 overflow-hidden">
+                            <img src="images/macaroni.webp" alt="معكرونة" class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-500">
+                            <div class="absolute top-4 right-4 bg-green-500 text-white px-4 py-2 rounded-full text-sm font-bold shadow-lg">
+                                15 دقيقة
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <h4 class="text-2xl font-black text-gray-900 mb-3">معكرونة بالصوص والخضار</h4>
+                            <span class="px-4 py-2 bg-blue-100 text-blue-700 rounded-full text-sm font-bold inline-block mb-4">
+                                طاقة مستدامة
+                            </span>
+                            <p class="text-gray-700 leading-relaxed mb-6">
+                                معكرونة كاملة + صوص طماطم + خضار. توفر كربوهيدرات معقدة للطاقة طويلة الأمد.
+                            </p>
+                            <button onclick="showMeal('meal8')" class="w-full px-6 py-3 bg-gradient-to-r from-primary-600 to-primary-500 text-white rounded-xl font-bold hover:shadow-lg transition-all">
+                                عرض التفاصيل
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Desserts -->
+            <div class="mb-20">
+                <div class="flex items-center gap-4 mb-8">
+                    <div class="w-16 h-16 bg-gradient-to-br from-pink-400 to-rose-500 rounded-2xl flex items-center justify-center text-3xl shadow-lg">
+                        🍪
+                    </div>
+                    <h3 class="text-3xl font-black text-gray-900">حلويات صحية</h3>
+                </div>
+
+                <div class="grid md:grid-cols-2 gap-8">
+                    <!-- Dessert 1 -->
+                    <div class="group bg-white rounded-3xl shadow-lg hover:shadow-2xl overflow-hidden card-hover">
+                        <div class="relative h-56 overflow-hidden">
+                            <img src="images/Energy balls.webp" alt="كرات الطاقة" class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-500">
+                            <div class="absolute top-4 right-4 bg-green-500 text-white px-4 py-2 rounded-full text-sm font-bold shadow-lg">
+                                10 دقائق
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <h4 class="text-2xl font-black text-gray-900 mb-3">كرات الطاقة بالتمر والشوفان</h4>
+                            <span class="px-4 py-2 bg-orange-100 text-orange-700 rounded-full text-sm font-bold inline-block mb-4">
+                                طاقة طبيعية
+                            </span>
+                            <p class="text-gray-700 leading-relaxed mb-6">
+                                تمر + شوفان + مكسرات + عسل. حلوى صحية بدون سكر مضاف، بديل ممتاز للحلويات المصنعة.
+                            </p>
+                            <button onclick="showMeal('meal9')" class="w-full px-6 py-3 bg-gradient-to-r from-primary-600 to-primary-500 text-white rounded-xl font-bold hover:shadow-lg transition-all">
+                                عرض التفاصيل
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Dessert 2 -->
+                    <div class="group bg-white rounded-3xl shadow-lg hover:shadow-2xl overflow-hidden card-hover">
+                        <div class="relative h-56 overflow-hidden">
+                            <img src="images/chocolate.webp" alt="شوكولاتة" class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-500">
+                            <div class="absolute top-4 right-4 bg-green-500 text-white px-4 py-2 rounded-full text-sm font-bold shadow-lg">
+                                1 دقيقة
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <h4 class="text-2xl font-black text-gray-900 mb-3">شوكولاتة داكنة مع فواكه مجففة</h4>
+                            <span class="px-4 py-2 bg-pink-100 text-pink-700 rounded-full text-sm font-bold inline-block mb-4">
+                                تحسن المزاج
+                            </span>
+                            <p class="text-gray-700 leading-relaxed mb-6">
+                                شوكولاتة 70% كاكاو + زبيب. تحتوي على مضادات أكسدة وتحسن المزاج والتركيز.
+                            </p>
+                            <button onclick="showMeal('meal10')" class="w-full px-6 py-3 bg-gradient-to-r from-primary-600 to-primary-500 text-white rounded-xl font-bold hover:shadow-lg transition-all">
+                                عرض التفاصيل
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Drinks -->
+            <div>
+                <div class="flex items-center gap-4 mb-8">
+                    <div class="w-16 h-16 bg-gradient-to-br from-blue-400 to-cyan-500 rounded-2xl flex items-center justify-center text-3xl shadow-lg">
+                        🥛
+                    </div>
+                    <h3 class="text-3xl font-black text-gray-900">مشروبات صحية</h3>
+                </div>
+
+                <div class="grid md:grid-cols-2 gap-8">
+                    <!-- Drink 1 -->
+                    <div class="group bg-white rounded-3xl shadow-lg hover:shadow-2xl overflow-hidden card-hover">
+                        <div class="relative h-56 overflow-hidden">
+                            <img src="images/orange juice.webp" alt="عصير برتقال" class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-500">
+                            <div class="absolute top-4 right-4 bg-green-500 text-white px-4 py-2 rounded-full text-sm font-bold shadow-lg">
+                                3 دقائق
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <h4 class="text-2xl font-black text-gray-900 mb-3">عصير برتقال طازج</h4>
+                            <span class="px-4 py-2 bg-orange-100 text-orange-700 rounded-full text-sm font-bold inline-block mb-4">
+                                فيتامين C
+                            </span>
+                            <p class="text-gray-700 leading-relaxed mb-6">
+                                3 برتقالات طازجة. غني بفيتامين C الذي يحارب التعب ويقوي المناعة ويرطب الجسم.
+                            </p>
+                            <button onclick="showMeal('meal11')" class="w-full px-6 py-3 bg-gradient-to-r from-primary-600 to-primary-500 text-white rounded-xl font-bold hover:shadow-lg transition-all">
+                                عرض التفاصيل
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Drink 2 -->
+                    <div class="group bg-white rounded-3xl shadow-lg hover:shadow-2xl overflow-hidden card-hover">
+                        <div class="relative h-56 overflow-hidden">
+                            <img src="images/tea.webp" alt="شاي أخضر" class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-500">
+                            <div class="absolute top-4 right-4 bg-green-500 text-white px-4 py-2 rounded-full text-sm font-bold shadow-lg">
+                                5 دقائق
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <h4 class="text-2xl font-black text-gray-900 mb-3">شاي أخضر بالنعناع</h4>
+                            <span class="px-4 py-2 bg-green-100 text-green-700 rounded-full text-sm font-bold inline-block mb-4">
+                                يحسن التركيز
+                            </span>
+                            <p class="text-gray-700 leading-relaxed mb-6">
+                                شاي أخضر + نعناع طازج + عسل. يحتوي على مضادات أكسدة والنعناع يهدئ الأعصاب.
+                            </p>
+                            <button onclick="showMeal('meal12')" class="w-full px-6 py-3 bg-gradient-to-r from-primary-600 to-primary-500 text-white rounded-xl font-bold hover:shadow-lg transition-all">
+                                عرض التفاصيل
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Avoid Foods -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <div class="inline-flex items-center gap-2 px-4 py-2 bg-red-100 text-red-700 rounded-full font-bold mb-4">
+                    <i class="fas fa-exclamation-triangle text-xl"></i>
+                    <span>تحذير مهم</span>
+                </div>
+                <h2 class="text-4xl lg:text-5xl font-black text-gray-900 mb-4">
+                    🚫 أطعمة يجب تجنبها أثناء المذاكرة
+                </h2>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="group bg-gradient-to-br from-red-50 to-pink-50 p-8 rounded-3xl border-2 border-red-200 text-center card-hover">
+                    <div class="text-6xl mb-4">🥤</div>
+                    <h3 class="text-xl font-black text-red-700 mb-3">المشروبات الغازية</h3>
+                    <p class="text-gray-700 leading-relaxed">
+                        سكر عالي جداً + هبوط مفاجئ في الطاقة + ضرر للأسنان
+                    </p>
+                </div>
+
+                <div class="group bg-gradient-to-br from-red-50 to-pink-50 p-8 rounded-3xl border-2 border-red-200 text-center card-hover">
+                    <div class="text-6xl mb-4">🍔</div>
+                    <h3 class="text-xl font-black text-red-700 mb-3">الوجبات السريعة</h3>
+                    <p class="text-gray-700 leading-relaxed">
+                        عالية السعرات + منخفضة القيمة الغذائية + تسبب الخمول
+                    </p>
+                </div>
+
+                <div class="group bg-gradient-to-br from-red-50 to-pink-50 p-8 rounded-3xl border-2 border-red-200 text-center card-hover">
+                    <div class="text-6xl mb-4">🍬</div>
+                    <h3 class="text-xl font-black text-red-700 mb-3">الحلويات المصنعة</h3>
+                    <p class="text-gray-700 leading-relaxed">
+                        سكر صناعي + تقلبات مزاجية + لا تعطي طاقة حقيقية
+                    </p>
+                </div>
+
+                <div class="group bg-gradient-to-br from-red-50 to-pink-50 p-8 rounded-3xl border-2 border-red-200 text-center card-hover">
+                    <div class="text-6xl mb-4">🥔</div>
+                    <h3 class="text-xl font-black text-red-700 mb-3">الشيبسي والمقرمشات</h3>
+                    <p class="text-gray-700 leading-relaxed">
+                        ملح عالي + دهون ضارة + تسبب جوع سريع
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tips -->
+    <section class="py-20 bg-gradient-to-br from-green-50 to-teal-50">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <div class="inline-flex items-center gap-2 px-4 py-2 bg-green-100 text-green-700 rounded-full font-bold mb-4">
+                    <i class="fas fa-lightbulb text-xl"></i>
+                    <span>نصائح ذهبية</span>
+                </div>
+                <h2 class="text-4xl lg:text-5xl font-black text-gray-900">
+                    💡 نصائح ذهبية للتغذية الصحية
+                </h2>
+            </div>
+
+            <div class="max-w-4xl mx-auto bg-white p-8 lg:p-12 rounded-3xl shadow-2xl">
+                <ul class="space-y-4">
+                    <li class="flex items-start gap-4 p-4 bg-green-50 rounded-2xl hover:bg-green-100 transition-colors">
+                        <div class="flex-shrink-0 w-10 h-10 bg-green-500 text-white rounded-xl flex items-center justify-center font-bold">
+                            ✅
+                        </div>
+                        <p class="text-gray-800 text-lg leading-relaxed">
+                            <strong>لا تفوت وجبة الفطور أبداً</strong> - هي أهم وجبة في اليوم
+                        </p>
+                    </li>
+                    <li class="flex items-start gap-4 p-4 bg-blue-50 rounded-2xl hover:bg-blue-100 transition-colors">
+                        <div class="flex-shrink-0 w-10 h-10 bg-blue-500 text-white rounded-xl flex items-center justify-center font-bold">
+                            ✅
+                        </div>
+                        <p class="text-gray-800 text-lg leading-relaxed">
+                            <strong>اشرب 8 أكواب ماء يومياً</strong> - الجفاف يقلل التركيز
+                        </p>
+                    </li>
+                    <li class="flex items-start gap-4 p-4 bg-orange-50 rounded-2xl hover:bg-orange-100 transition-colors">
+                        <div class="flex-shrink-0 w-10 h-10 bg-orange-500 text-white rounded-xl flex items-center justify-center font-bold">
+                            ✅
+                        </div>
+                        <p class="text-gray-800 text-lg leading-relaxed">
+                            <strong>تناول 5 حصص فواكه وخضار</strong> - كل الألوان مفيدة
+                        </p>
+                    </li>
+                    <li class="flex items-start gap-4 p-4 bg-purple-50 rounded-2xl hover:bg-purple-100 transition-colors">
+                        <div class="flex-shrink-0 w-10 h-10 bg-purple-500 text-white rounded-xl flex items-center justify-center font-bold">
+                            ✅
+                        </div>
+                        <p class="text-gray-800 text-lg leading-relaxed">
+                            <strong>جهز وجباتك مسبقاً</strong> - توفر وقت ومجهود
+                        </p>
+                    </li>
+                    <li class="flex items-start gap-4 p-4 bg-pink-50 rounded-2xl hover:bg-pink-100 transition-colors">
+                        <div class="flex-shrink-0 w-10 h-10 bg-pink-500 text-white rounded-xl flex items-center justify-center font-bold">
+                            ✅
+                        </div>
+                        <p class="text-gray-800 text-lg leading-relaxed">
+                            <strong>لا تذاكر وأنت جائع</strong> - الجوع يشتت الانتباه
+                        </p>
+                    </li>
+                    <li class="flex items-start gap-4 p-4 bg-teal-50 rounded-2xl hover:bg-teal-100 transition-colors">
+                        <div class="flex-shrink-0 w-10 h-10 bg-teal-500 text-white rounded-xl flex items-center justify-center font-bold">
+                            ✅
+                        </div>
+                        <p class="text-gray-800 text-lg leading-relaxed">
+                            <strong>تجنب الأكل قبل النوم مباشرة</strong> - يؤثر على نوعية النوم
+                        </p>
+                    </li>
+                    <li class="flex items-start gap-4 p-4 bg-yellow-50 rounded-2xl hover:bg-yellow-100 transition-colors">
+                        <div class="flex-shrink-0 w-10 h-10 bg-yellow-500 text-white rounded-xl flex items-center justify-center font-bold">
+                            ✅
+                        </div>
+                        <p class="text-gray-800 text-lg leading-relaxed">
+                            <strong>استبدل السكر بالعسل</strong> - بديل طبيعي وصحي
+                        </p>
+                    </li>
+                    <li class="flex items-start gap-4 p-4 bg-indigo-50 rounded-2xl hover:bg-indigo-100 transition-colors">
+                        <div class="flex-shrink-0 w-10 h-10 bg-indigo-500 text-white rounded-xl flex items-center justify-center font-bold">
+                            ✅
+                        </div>
+                        <p class="text-gray-800 text-lg leading-relaxed">
+                            <strong>اقرأ مكونات الأطعمة المعلبة</strong> - تجنب المواد الحافظة
+                        </p>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white pt-20 pb-10">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-3 gap-12 mb-12">
+                <div>
+                    <div class="flex items-center gap-3 mb-6">
+                        <div class="w-28 h-28  from-primary-500 to-secondary-500 rounded-2xl flex items-center justify-center text-2xl">
+                            <img src="images/logo.webp" alt="شعار الموقع" class="w-24 h-24 object-contain">
+                        </div>
+                        <h3 class="text-2xl font-black">دليل الحياة الصحية</h3>
+                    </div>
+                    <p class="text-gray-400 leading-relaxed">
+                        موقع تعليمي يهدف إلى مساعدة طلاب المرحلة الإعدادية على تحقيق التوازن بين النجاح الدراسي والصحة الجيدة.
+                    </p>
+                </div>
+
+                <div>
+                    <h3 class="text-xl font-black mb-6">روابط سريعة</h3>
+                    <ul class="space-y-3">
+                        <li><a href="index.html" class="text-gray-400 hover:text-primary-400 transition-colors flex items-center gap-2">
+                            <i class="fas fa-chevron-left text-xs"></i>
+                            <span>الرئيسية</span>
+                        </a></li>
+                        <li><a href="meals.html" class="text-gray-400 hover:text-primary-400 transition-colors flex items-center gap-2">
+                            <i class="fas fa-chevron-left text-xs"></i>
+                            <span>الوجبات الصحية</span>
+                        </a></li>
+                        <li><a href="exercises.html" class="text-gray-400 hover:text-primary-400 transition-colors flex items-center gap-2">
+                            <i class="fas fa-chevron-left text-xs"></i>
+                            <span>التمارين</span>
+                        </a></li>
+                        <li><a href="tips.html" class="text-gray-400 hover:text-primary-400 transition-colors flex items-center gap-2">
+                            <i class="fas fa-chevron-left text-xs"></i>
+                            <span>النصائح</span>
+                        </a></li>
+                        <li><a href="contact.html" class="text-gray-400 hover:text-primary-400 transition-colors flex items-center gap-2">
+                            <i class="fas fa-chevron-left text-xs"></i>
+                            <span>تواصل معنا</span>
+                        </a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="text-xl font-black mb-6">رؤيتنا</h3>
+                    <p class="text-gray-400 leading-relaxed mb-6">
+                        بناء جيل من الطلاب الأصحاء المتفوقين الذين يدركون أهمية الصحة في رحلتهم التعليمية.
+                    </p>
+                    <div class="flex gap-3">
+                        <a href="https://www.facebook.com/abdullah.soliman.329839" class="w-12 h-12 bg-gray-800 hover:bg-blue-600 rounded-xl flex items-center justify-center transition-colors" target="_blank">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="https://x.com/Lawyer_RIP" class="w-12 h-12 bg-gray-800 hover:bg-sky-400 rounded-xl flex items-center justify-center transition-colors" target="_blank">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="https://www.instagram.com/as__.__1?igsh=ODd0aGpmYXU5bWtz&utm_source=qr" class="w-12 h-12 bg-gray-800 hover:bg-purple-600 rounded-xl flex items-center justify-center transition-colors" target="_blank">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="border-t border-gray-800 pt-8 text-center">
+                <p class="text-gray-400 mb-2">
+                    © 2026 جميع الحقوق محفوظة لـ: <strong class="text-white">عبدالله سليمان</strong>
+                </p>
+                <p class="text-sm text-gray-500 mb-3">
+                    مشروع تعليمي مقدم لمسابقة مواقع الويب - المرحلة الإعدادية
+                </p>
+                <p class="text-lg font-bold text-primary-400">
+                    💪 "النجاح يبدأ بجسم صحي وعقل سليم"
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal for Meal Details -->
+    <div id="mealModal" class="hidden fixed inset-0 bg-black bg-opacity-50 z-50 flex items-center justify-center p-4">
+        <div class="bg-white rounded-3xl shadow-2xl max-w-2xl w-full max-h-[90vh] overflow-y-auto">
+            <div class="sticky top-0 bg-gradient-to-r from-primary-600 to-primary-500 text-white p-6 rounded-t-3xl flex items-center justify-between z-10">
+                <h3 id="modalTitle" class="text-2xl font-black"></h3>
+                <button onclick="closeMealModal()" class="w-10 h-10 bg-white/20 hover:bg-white/30 rounded-xl flex items-center justify-center transition-colors">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div id="printArea">
+                <div id="modalContent" class="p-8"></div>
+            </div>
+            
+            <!-- أزرار المشاركة والطباعة -->
+            <div class="no-print sticky bottom-0 bg-white border-t-2 border-gray-100 p-6 rounded-b-3xl flex gap-4">
+                <button onclick="printMeal()" class="flex-1 px-6 py-4 bg-gradient-to-r from-blue-600 to-blue-500 text-white rounded-xl font-bold shadow-lg hover:shadow-xl transform hover:-translate-y-1 transition-all duration-300 flex items-center justify-center gap-2">
+                    <i class="fas fa-print text-xl"></i>
+                    <span>طباعة</span>
+                </button>
+                <button onclick="shareMeal()" class="flex-1 px-6 py-4 bg-gradient-to-r from-green-600 to-green-500 text-white rounded-xl font-bold shadow-lg hover:shadow-xl transform hover:-translate-y-1 transition-all duration-300 flex items-center justify-center gap-2">
+                    <i class="fas fa-share-alt text-xl"></i>
+                    <span>مشاركة</span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Mobile Menu
+        document.getElementById('mobile-menu-btn').addEventListener('click', function() {
+            document.getElementById('mobile-menu').classList.toggle('hidden');
+        });
+
+        // Meal Details Data
+        const meals = {
+            'meal1': {
+                title: 'سندوتش موز وزبدة فول سوداني',
+                ingredients: [
+                    'موزة واحدة ناضجة',
+                    'شريحتان من التوست (يفضل الكامل)',
+                    '2 ملعقة كبيرة زبدة فول سوداني طبيعية'
+                ],
+                steps: [
+                    'ادهن التوست بزبدة الفول السوداني بشكل متساوٍ',
+                    'قطّع الموزة إلى شرائح رقيقة',
+                    'رتب شرائح الموز على التوست',
+                    'اضغط الشريحة الثانية برفق',
+                    'قطع السندوتش بالنصف واستمتع به!'
+                ],
+                benefits: '✅ الموز: غني بالبوتاسيوم الذي يحسن وظائف الدماغ\n✅ زبدة الفول: بروتين نباتي ودهون صحية\n✅ يعطي طاقة مستدامة لساعات',
+                calories: '~ 350 سعرة حرارية',
+                prepTime: '5 دقائق'
+            },
+            'meal2': {
+                title: 'بيض مسلوق مع خبز وخضار',
+                ingredients: [
+                    '2 بيضة متوسطة الحجم',
+                    'خبز كامل (شريحتان)',
+                    'خيار مقطع شرائح',
+                    'طماطم مقطعة شرائح',
+                    'رشة ملح وفلفل أسود'
+                ],
+                steps: [
+                    'ضع البيض في ماء بارد واتركه يغلي',
+                    'بعد الغليان، اتركه 10 دقائق',
+                    'ضع البيض في ماء بارد ليسهل تقشيره',
+                    'قشر البيض وقطعه إلى شرائح',
+                    'رتب على الخبز مع الخضار',
+                    'تبّل بالملح والفلفل'
+                ],
+                benefits: '✅ البيض: مصدر ممتاز للبروتين والكولين (يحسن الذاكرة)\n✅ الخبز الكامل: كربوهيدرات معقدة للطاقة\n✅ الخضار: فيتامينات ومعادن',
+                calories: '~ 300 سعرة حرارية',
+                prepTime: '10 دقائق'
+            },
+            'meal3': {
+                title: 'زبادي بالعسل والمكسرات',
+                ingredients: [
+                    'كوب زبادي طبيعي (200 مل)',
+                    'ملعقة كبيرة عسل نحل طبيعي',
+                    'حفنة مكسرات مشكلة (لوز، جوز، كاجو)',
+                    'اختياري: رشة قرفة'
+                ],
+                steps: [
+                    'ضع الزبادي في وعاء',
+                    'أضف العسل وقلب جيداً',
+                    'رش المكسرات على الوجه',
+                    'أضف القرفة إذا أردت',
+                    'استمتع به بارداً'
+                ],
+                benefits: '✅ الزبادي: بروبيوتيك مفيد للهضم\n✅ العسل: سكر طبيعي وطاقة سريعة\n✅ المكسرات: دهون صحية وبروتين',
+                calories: '~ 250 سعرة حرارية',
+                prepTime: '3 دقائق'
+            },
+            'meal4': {
+                title: 'تفاح مع زبدة اللوز',
+                ingredients: [
+                    'تفاحة متوسطة',
+                    '2 ملعقة كبيرة زبدة لوز',
+                    'اختياري: رشة قرفة أو عسل'
+                ],
+                steps: [
+                    'اغسل التفاحة جيداً',
+                    'قطعها إلى شرائح أو أرباع',
+                    'ادهن كل قطعة بزبدة اللوز',
+                    'رش القرفة أو العسل حسب الرغبة'
+                ],
+                benefits: '✅ التفاح: ألياف تشعرك بالشبع\n✅ زبدة اللوز: دهون صحية للدماغ\n✅ وجبة خفيفة مثالية بين الوجبات',
+                calories: '~ 200 سعرة حرارية',
+                prepTime: '2 دقيقة'
+            },
+            'meal5': {
+                title: 'سموثي الفواكه والحليب',
+                ingredients: [
+                    'موزة واحدة',
+                    '5-6 حبات فراولة',
+                    'كوب حليب (250 مل)',
+                    'ملعقة عسل',
+                    'اختياري: نصف كوب شوفان'
+                ],
+                steps: [
+                    'ضع جميع المكونات في الخلاط',
+                    'اخلط لمدة دقيقة حتى يصبح ناعماً',
+                    'صب في كوب',
+                    'اشربه مباشرة طازجاً'
+                ],
+                benefits: '✅ مليء بالفيتامينات والمعادن\n✅ سهل الهضم والامتصاص\n✅ يعطي طاقة فورية',
+                calories: '~ 280 سعرة حرارية',
+                prepTime: '5 دقائق'
+            },
+            'meal6': {
+                title: 'حفنة مكسرات مشكلة',
+                ingredients: [
+                    'لوز (10 حبات)',
+                    'جوز (5 حبات)',
+                    'كاجو (8 حبات)',
+                    'اختياري: زبيب'
+                ],
+                steps: [
+                    'امزج المكسرات معاً',
+                    'احتفظ بها في علبة محكمة',
+                    'تناول حفنة صغيرة عند الحاجة'
+                ],
+                benefits: '✅ أوميجا 3 للدماغ\n✅ بروتين نباتي عالي\n✅ دهون صحية مفيدة\n✅ سهل الحمل معك في أي مكان',
+                calories: '~ 180 سعرة حرارية',
+                prepTime: '1 دقيقة',
+                tip: '💡 لا تكثر منها - حفنة صغيرة تكفي'
+            },
+            'meal7': {
+                title: 'ساندوتش جبنة قريش مع خضار',
+                ingredients: [
+                    '3 ملاعق جبنة قريش',
+                    'خبز كامل (شريحتان)',
+                    'خس وطماطم وخيار',
+                    'زيت زيتون (قطرات)',
+                    'رشة زعتر'
+                ],
+                steps: [
+                    'افرد الجبنة على الخبز',
+                    'أضف الخضار المقطعة',
+                    'رش بزيت الزيتون والزعتر',
+                    'أغلق السندوتش واستمتع'
+                ],
+                benefits: '✅ الجبنة القريش: قليلة الدسم وغنية بالبروتين\n✅ الخضار: فيتامينات ومعادن\n✅ يشعرك بالشبع لساعات',
+                calories: '~ 220 سعرة حرارية',
+                prepTime: '5 دقائق'
+            },
+            'meal8': {
+                title: 'معكرونة بالصوص والخضار',
+                ingredients: [
+                    'معكرونة كاملة (كوب)',
+                    'صوص طماطم طبيعي',
+                    'خضار مشكلة (فلفل، كوسة، بروكلي)',
+                    'قليل من زيت الزيتون',
+                    'بهارات (ريحان، أوريجانو)'
+                ],
+                steps: [
+                    'اسلق المعكرونة حسب التعليمات',
+                    'قلّي الخضار في قليل من الزيت',
+                    'أضف صوص الطماطم والبهارات',
+                    'اخلط المعكرونة مع الصوص',
+                    'قدمها ساخنة'
+                ],
+                benefits: '✅ كربوهيدرات معقدة للطاقة\n✅ الخضار: ألياف وفيتامينات\n✅ وجبة متكاملة ومشبعة',
+                calories: '~ 400 سعرة حرارية',
+                prepTime: '15 دقيقة'
+            },
+            'meal9': {
+                title: 'كرات الطاقة بالتمر والشوفان',
+                ingredients: [
+                    'كوب تمر منزوع النوى',
+                    'كوب شوفان',
+                    'نصف كوب مكسرات مطحونة',
+                    'ملعقتان عسل',
+                    'ملعقة كاكاو (اختياري)'
+                ],
+                steps: [
+                    'اخلط التمر والمكسرات في الخلاط',
+                    'أضف الشوفان والعسل والكاكاو',
+                    'اخلط حتى يتماسك الخليط',
+                    'شكّل كرات صغيرة',
+                    'احتفظ بها في الثلاجة'
+                ],
+                benefits: '✅ حلوى صحية بدون سكر مضاف\n✅ طاقة طبيعية سريعة\n✅ غنية بالألياف والمعادن',
+                calories: '~ 120 سعرة لكل كرة',
+                prepTime: '10 دقائق',
+                tip: '💡 يمكنك تحضير كمية كبيرة وتخزينها لأسبوع'
+            },
+            'meal10': {
+                title: 'شوكولاتة داكنة مع فواكه مجففة',
+                ingredients: [
+                    '30 جرام شوكولاتة داكنة (70% كاكاو)',
+                    'حفنة زبيب أو مشمش مجفف',
+                    'اختياري: 5 حبات لوز'
+                ],
+                steps: [
+                    'كسّر الشوكولاتة إلى قطع صغيرة',
+                    'رتبها في طبق مع الفواكه المجففة',
+                    'تناولها ببطء واستمتع بالطعم'
+                ],
+                benefits: '✅ الشوكولاتة الداكنة: مضادات أكسدة قوية\n✅ تحسن المزاج والتركيز\n✅ الفواكه المجففة: حديد وطاقة',
+                calories: '~ 180 سعرة حرارية',
+                prepTime: '1 دقيقة',
+                warning: '⚠️ لا تكثر - قطعة صغيرة كافية يومياً'
+            },
+            'meal11': {
+                title: 'عصير برتقال طازج',
+                ingredients: [
+                    '3-4 برتقالات كبيرة',
+                    'اختياري: نصف ليمونة',
+                    'اختياري: ملعقة عسل'
+                ],
+                steps: [
+                    'قطع البرتقال نصفين',
+                    'اعصره بالعصارة',
+                    'صفّي العصير إذا أردت',
+                    'أضف الليمون والعسل حسب الرغبة',
+                    'اشربه مباشرة للحصول على كل الفيتامينات'
+                ],
+                benefits: '✅ غني بفيتامين C - يقوي المناعة\n✅ يحارب التعب والإرهاق\n✅ يرطب الجسم بشكل ممتاز',
+                calories: '~ 120 سعرة حرارية',
+                prepTime: '3 دقائق',
+                tip: '💡 اشربه مباشرة - فيتامين C يتأكسد بسرعة'
+            },
+            'meal12': {
+                title: 'شاي أخضر بالنعناع',
+                ingredients: [
+                    'كيس أو ملعقة شاي أخضر',
+                    'أوراق نعناع طازجة',
+                    'كوب ماء ساخن',
+                    'ملعقة عسل'
+                ],
+                steps: [
+                    'اغلي الماء (لكن لا تجعله يغلي بشدة)',
+                    'ضع الشاي الأخضر في الكوب',
+                    'اسكب الماء واترك 3 دقائق',
+                    'أضف النعناع والعسل',
+                    'استمتع به دافئاً'
+                ],
+                benefits: '✅ مضادات أكسدة قوية\n✅ النعناع يهدئ الأعصاب\n✅ يحسن التركيز والانتباه\n✅ يساعد على الهضم',
+                calories: '~ 20 سعرة حرارية',
+                prepTime: '5 دقائق',
+                tip: '💡 لا تضيف السكر - استخدم العسل'
+            }
+        };
+
+        let currentMealId = '';
+
+        function showMeal(id) {
+            currentMealId = id;
+            const meal = meals[id];
+            const modal = document.getElementById('mealModal');
+            const title = document.getElementById('modalTitle');
+            const content = document.getElementById('modalContent');
+            
+            title.textContent = meal.title;
+            
+            let html = '<div class="space-y-6">';
+            
+            // Time and Calories
+            html += '<div class="flex gap-4 justify-center flex-wrap">';
+            if (meal.prepTime) {
+                html += `<div class="px-4 py-2 bg-green-100 text-green-700 rounded-xl font-bold">
+                    <i class="fas fa-clock ml-1"></i> ${meal.prepTime}
+                </div>`;
+            }
+            if (meal.calories) {
+                html += `<div class="px-4 py-2 bg-blue-100 text-blue-700 rounded-xl font-bold">
+                    <i class="fas fa-fire ml-1"></i> ${meal.calories}
+                </div>`;
+            }
+            html += '</div>';
+            
+            // Ingredients
+            if (meal.ingredients) {
+                html += '<div><h4 class="text-xl font-black text-gray-900 mb-4">المكونات:</h4><ul class="space-y-3">';
+                meal.ingredients.forEach((ingredient, i) => {
+                    html += `<li class="flex items-start gap-3 p-4 bg-amber-50 rounded-xl">
+                        <span class="flex-shrink-0 w-8 h-8 bg-amber-500 text-white rounded-lg flex items-center justify-center font-bold text-sm">${i+1}</span>
+                        <span class="text-gray-800 leading-relaxed">${ingredient}</span>
+                    </li>`;
+                });
+                html += '</ul></div>';
+            }
+            
+            // Steps
+            if (meal.steps) {
+                html += '<div><h4 class="text-xl font-black text-gray-900 mb-4">خطوات التحضير:</h4><ol class="space-y-3">';
+                meal.steps.forEach((step, i) => {
+                    html += `<li class="flex items-start gap-3 p-4 bg-green-50 rounded-xl">
+                        <span class="flex-shrink-0 w-8 h-8 bg-green-500 text-white rounded-lg flex items-center justify-center font-bold">${i+1}</span>
+                        <span class="text-gray-800 leading-relaxed">${step}</span>
+                    </li>`;
+                });
+                html += '</ol></div>';
+            }
+            
+            // Benefits
+            if (meal.benefits) {
+                html += `<div class="p-6 bg-green-50 rounded-2xl border-2 border-green-200">
+                    <h4 class="text-xl font-black text-gray-900 mb-3">الفوائد الصحية:</h4>
+                    <p class="text-gray-800 leading-relaxed whitespace-pre-line">${meal.benefits}</p>
+                </div>`;
+            }
+            
+            // Tip
+            if (meal.tip) {
+                html += `<div class="p-6 bg-amber-50 rounded-2xl border-2 border-amber-200">
+                    <p class="text-gray-800 font-bold">${meal.tip}</p>
+                </div>`;
+            }
+            
+            // Warning
+            if (meal.warning) {
+                html += `<div class="p-6 bg-red-50 rounded-2xl border-2 border-red-200">
+                    <p class="text-red-700 font-bold">${meal.warning}</p>
+                </div>`;
+            }
+            
+            html += '</div>';
+            
+            content.innerHTML = html;
+            modal.classList.remove('hidden');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeMealModal() {
+            const modal = document.getElementById('mealModal');
+            modal.classList.add('hidden');
+            document.body.style.overflow = 'auto';
+        }
+
+        // دالة الطباعة
+        function printMeal() {
+            window.print();
+        }
+
+        // دالة المشاركة
+        function shareMeal() {
+            const meal = meals[currentMealId];
+            const shareText = `${meal.title}\n\n${meal.benefits}\n\nمن موقع: دليل الحياة الصحية للطلاب`;
+            
+            // التحقق من دعم واجهة المشاركة
+            if (navigator.share) {
+                navigator.share({
+                    title: meal.title,
+                    text: shareText,
+                    url: window.location.href
+                }).then(() => {
+                    console.log('تمت المشاركة بنجاح');
+                }).catch((error) => {
+                    console.log('خطأ في المشاركة:', error);
+                    // في حالة الفشل، نستخدم طريقة النسخ
+                    copyToClipboard(shareText);
+                });
+            } else {
+                // إذا لم تكن واجهة المشاركة مدعومة، ننسخ النص
+                copyToClipboard(shareText);
+            }
+        }
+
+        // دالة نسخ النص
+        function copyToClipboard(text) {
+            const textarea = document.createElement('textarea');
+            textarea.value = text;
+            textarea.style.position = 'fixed';
+            textarea.style.opacity = '0';
+            document.body.appendChild(textarea);
+            textarea.select();
+            
+            try {
+                document.execCommand('copy');
+                alert('تم نسخ تفاصيل الوجبة! يمكنك مشاركتها الآن');
+            } catch (err) {
+                console.error('خطأ في النسخ:', err);
+                alert('عذراً، حدث خطأ في النسخ');
+            }
+            
+            document.body.removeChild(textarea);
+        }
+
+        // Close modal on click outside
+        document.addEventListener('DOMContentLoaded', function() {
+            const modal = document.getElementById('mealModal');
+            if (modal) {
+                modal.addEventListener('click', function(e) {
+                    if (e.target === this) {
+                        closeMealModal();
+                    }
+                });
+            }
+        });
+
+        // Close modal on ESC key
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape') {
+                closeMealModal();
+            }
+        });
+    </script>
+    <script src="JS/script.js"></script>
+</body>
+</html>
